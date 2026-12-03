@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>colfrings — Academia gratuita de educación financiera para emprendedores</title>
+<meta name="description" content="colfrings es una academia online gratuita de educación financiera para emprendedores, freelancers y dueños de pequeños negocios: cursos, lecciones cortas, herramientas y plantillas. Contenido exclusivamente educativo.">
+<link rel="canonical" href="https://colfrings.online/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="colfrings">
+<meta property="og:title" content="colfrings — Academia gratuita de educación financiera">
+<meta property="og:description" content="Cursos, lecciones, herramientas y plantillas gratuitas para ordenar las finanzas de tu emprendimiento.">
+<meta property="og:url" content="https://colfrings.online/">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B5563">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B5563'/%3E%3Cpath d='M8 23V12h4v11zm6 0V15h4v8zm6 0V8h4v15z' fill='%23F2A541'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "colfrings",
+  "url": "https://colfrings.online/",
+  "email": "soporte@colfrings.online",
+  "description": "Academia online gratuita de educación financiera para emprendedores, freelancers y dueños de pequeños negocios. Contenido exclusivamente educativo.",
+  "founder": { "@type": "Person", "name": "DIEGO ARMANDO CASTRO RIOS" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Cra. 16 #86A-05, Chapinero",
+    "addressLocality": "Bogotá",
+    "addressRegion": "Cundinamarca",
+    "addressCountry": "CO"
+  }
+}
+</script>
+<script>
+/* ============ Google Consent Mode v2: TODO "denied" por defecto ============ */
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 500
+});
+/* Si el usuario ya eligió antes, se aplica su elección de inmediato */
+try {
+  var __c = JSON.parse(localStorage.getItem('cf_consent') || 'null');
+  if (__c) {
+    gtag('consent', 'update', {
+      analytics_storage: __c.analytics ? 'granted' : 'denied',
+      ad_storage: __c.ads ? 'granted' : 'denied',
+      ad_user_data: __c.ads ? 'granted' : 'denied',
+      ad_personalization: __c.ads ? 'granted' : 'denied'
+    });
+  }
+  var __t = localStorage.getItem('cf_theme');
+  if (!__t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) { __t = 'dark'; }
+  if (__t) { document.documentElement.setAttribute('data-theme', __t); }
+} catch (e) {}
+</script>
+<!--
+  ================== ETIQUETA DE GOOGLE ADS / GA4 (pegar aquí) ==================
+  1) Reemplaza G-XXXXXXXXXX (GA4) y AW-XXXXXXXXX (Google Ads) por tus IDs reales.
+  2) Quita los símbolos de comentario (la línea de apertura y la de cierre) para activar las etiquetas.
+  El Consent Mode ya está configurado arriba en "denied": las etiquetas solo medirán
+  cuando la persona acepte las cookies en el banner.
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+    gtag('config', 'AW-XXXXXXXXX');
+  </script>
+  ==============================================================================
+-->
+<style>
+:root{
+  --p:#0B5563; --p-dark:#08414c; --a:#F2A541; --a-dark:#c97d12;
+  --bg:#F6F8FA; --card:#ffffff; --tx:#16262c; --mut:#41545c; --bd:#d9e2e7;
+  --link:#0B5563; --ok:#1b7a43; --bad:#b3261e; --warn-bg:#fff6e5; --soft:#e8f2f4;
+  --sh:0 1px 3px rgba(11,85,99,.10),0 4px 14px rgba(11,85,99,.06);
+  --r:14px;
+}
+:root[data-theme="dark"]{
+  --p:#157f90; --p-dark:#0f6372; --bg:#0d1a1e; --card:#14262c; --tx:#e8f0f2; --mut:#b2c2c8; --bd:#27434c;
+  --link:#7fd0de; --ok:#5fd08f; --bad:#ff8f86; --warn-bg:#2b2412; --soft:#173740;
+  --sh:0 1px 3px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,h4{line-height:1.25;margin:0 0 .6em;color:var(--tx)}
+h1{font-size:clamp(1.9rem,4.5vw,2.8rem)}
+h2{font-size:clamp(1.45rem,3vw,1.9rem);margin-top:1.4em}
+h3{font-size:1.2rem;margin-top:1.4em}
+p{margin:0 0 1em}
+a{color:var(--link)}
+a:hover{text-decoration:none}
+ul,ol{padding-left:1.3em;margin:0 0 1em}
+li{margin-bottom:.4em}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--a);color:#16262c;padding:.6em 1em;z-index:3000;font-weight:700}
+.skip:focus{left:8px;top:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.narrow{max-width:820px}
+/* Header */
+#hdr{position:sticky;top:0;z-index:900;background:var(--card);border-bottom:1px solid var(--bd)}
+.hbar{display:flex;align-items:center;gap:10px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--p);text-decoration:none;margin-right:auto}
+:root[data-theme="dark"] .brand{color:var(--link)}
+.nav{display:flex;gap:2px;align-items:center}
+.nav a{padding:.5em .75em;border-radius:8px;text-decoration:none;color:var(--tx);font-weight:600;font-size:.97rem}
+.nav a:hover{background:var(--soft)}
+.nav a[aria-current="page"]{background:var(--soft);color:var(--p);box-shadow:inset 0 -3px 0 var(--a)}
+:root[data-theme="dark"] .nav a[aria-current="page"]{color:var(--link)}
+.ibtn{background:transparent;border:1px solid var(--bd);color:var(--tx);border-radius:10px;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.ibtn:hover{background:var(--soft)}
+#burger{display:none}
+@media (max-width:900px){
+  #burger{display:inline-flex}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--bd);flex-direction:column;align-items:stretch;padding:8px 18px 14px;box-shadow:var(--sh)}
+  .nav.open{display:flex}
+  .nav a{padding:.8em .6em}
+}
+/* Reading bar */
+#rbar{position:fixed;top:0;left:0;height:5px;width:0;background:var(--a);z-index:1000;transition:width .1s}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font:inherit;font-weight:700;padding:.75em 1.3em;border-radius:10px;border:2px solid var(--p);background:var(--p);color:#fff;text-decoration:none;cursor:pointer;min-height:44px}
+.btn:hover{background:var(--p-dark);border-color:var(--p-dark)}
+.btn.amb{background:var(--a);border-color:var(--a);color:#16262c}
+.btn.amb:hover{background:#ffb95c;border-color:#ffb95c}
+.btn.out{background:transparent;color:var(--p)}
+:root[data-theme="dark"] .btn.out{color:var(--link);border-color:var(--link)}
+.btn.out:hover{background:var(--soft)}
+.btn.sm{padding:.45em .9em;min-height:38px;font-size:.93rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.done{background:var(--ok);border-color:var(--ok);color:#fff}
+:root[data-theme="dark"] .btn.done{color:#06210f}
+/* Hero */
+.hero{background:linear-gradient(135deg,#0B5563 0%,#0a4551 100%);color:#fff;padding:56px 0 60px}
+.hero h1,.hero p{color:#fff}
+.hero .lead{font-size:1.18rem;max-width:680px;opacity:.96}
+.hero .tag{display:inline-block;background:rgba(242,165,65,.2);color:#ffd79b;border:1px solid rgba(242,165,65,.55);padding:.25em .8em;border-radius:99px;font-weight:700;font-size:.9rem;margin-bottom:1em}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4em}
+.hero .btn.out{color:#fff;border-color:#fff}
+.hero .btn.out:hover{background:rgba(255,255,255,.12)}
+/* Layout bits */
+main{display:block;min-height:60vh;outline:none}
+section.blk{padding:34px 0}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:22px;box-shadow:var(--sh)}
+.card h3{margin-top:0}
+.step{position:relative;padding-top:34px}
+.step .num{position:absolute;top:-16px;left:20px;background:var(--a);color:#16262c;font-weight:800;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.course{display:flex;flex-direction:column}
+.course .ic{width:54px;height:54px;border-radius:14px;background:var(--soft);color:var(--p);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+:root[data-theme="dark"] .course .ic{color:var(--link)}
+.course .meta{color:var(--mut);font-size:.93rem;margin-bottom:10px}
+.course p{flex:1}
+.bar{height:10px;background:var(--bd);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--a);border-radius:99px;transition:width .3s}
+.pl{font-size:.9rem;color:var(--mut);margin:6px 0 14px}
+.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.yes li::marker{content:"✓  ";color:var(--ok);font-weight:700}
+.no li::marker{content:"✕  ";color:var(--bad);font-weight:700}
+.notice{background:var(--warn-bg);border:1px solid var(--a);border-left:6px solid var(--a);border-radius:10px;padding:14px 18px;font-size:.95rem;color:var(--tx);margin:24px 0}
+.crumb{font-size:.93rem;color:var(--mut);margin:20px 0 6px}
+.crumb a{color:var(--link)}
+.pagehead{padding:28px 0 6px}
+.pagehead p{color:var(--mut);max-width:720px}
+/* Lesson */
+.lgrid{display:grid;grid-template-columns:290px minmax(0,1fr);gap:26px;align-items:start;padding:10px 0 40px}
+.side{position:sticky;top:80px;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:16px;max-height:calc(100vh - 100px);overflow:auto}
+.side h2{font-size:1.05rem;margin:0 0 .6em}
+.side ol{list-style:none;padding:0;margin:0}
+.side li{margin:0 0 4px}
+.side a{display:flex;gap:8px;align-items:flex-start;padding:.55em .6em;border-radius:8px;text-decoration:none;color:var(--tx);font-size:.95rem;line-height:1.35}
+.side a:hover{background:var(--soft)}
+.side a[aria-current="page"]{background:var(--soft);font-weight:700;box-shadow:inset 3px 0 0 var(--a)}
+.side .ck{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--bd);display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
+.side .ck.on{background:var(--ok);border-color:var(--ok);color:#fff}
+#sidetoggle{display:none;width:100%;justify-content:space-between;margin-bottom:12px}
+@media (max-width:860px){
+  .lgrid{grid-template-columns:1fr}
+  #sidetoggle{display:flex}
+  .side{position:static;max-height:none;display:none;margin-bottom:12px}
+  .side.open{display:block}
+}
+.art{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:clamp(18px,4vw,36px);box-shadow:var(--sh)}
+.art h1{font-size:clamp(1.6rem,3.5vw,2.2rem)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{background:var(--soft);color:var(--p);font-weight:700;font-size:.88rem;border-radius:99px;padding:.25em .85em}
+:root[data-theme="dark"] .chip{color:var(--link)}
+.obj{background:var(--soft);border-left:5px solid var(--p);border-radius:10px;padding:14px 18px;margin:0 0 20px}
+.ex{background:var(--bg);border:1px dashed var(--p);border-radius:12px;padding:6px 20px 2px;margin:20px 0}
+.ex h3{margin-top:.9em}
+.practice{background:var(--warn-bg);border:2px solid var(--a);border-radius:12px;padding:6px 20px 8px;margin:22px 0}
+.practice h3{margin-top:.9em}
+.quiz{border:1px solid var(--bd);border-radius:12px;padding:6px 20px 14px;margin:24px 0}
+.qq{margin:18px 0;padding-bottom:6px;border-bottom:1px solid var(--bd)}
+.qq:last-of-type{border-bottom:0}
+.qq .qt{font-weight:700;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--tx);background:var(--card);border:2px solid var(--bd);border-radius:10px;padding:.7em 1em;margin:0 0 8px;cursor:pointer;min-height:44px}
+.opt:hover:not([disabled]){border-color:var(--p)}
+.opt.right{border-color:var(--ok);background:rgba(27,122,67,.12)}
+.opt.wrong{border-color:var(--bad);background:rgba(179,38,30,.10)}
+.opt[disabled]{cursor:default}
+.fb{margin:8px 0 0;padding:10px 14px;border-radius:10px;background:var(--soft);font-size:.96rem}
+.fb.ok{border-left:5px solid var(--ok)}
+.fb.ko{border-left:5px solid var(--bad)}
+.score{font-weight:800;margin-top:10px}
+.lnav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-top:26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}
+/* Tools */
+.tool label{display:block;font-weight:700;margin:12px 0 4px}
+.tool .hint{font-weight:400;color:var(--mut);font-size:.88rem}
+input,select,textarea{width:100%;font:inherit;color:var(--tx);background:var(--card);border:2px solid var(--bd);border-radius:10px;padding:.6em .8em;min-height:44px}
+input:focus,select:focus,textarea:focus{border-color:var(--p)}
+textarea{min-height:130px;resize:vertical}
+.err{color:var(--bad);font-weight:600;font-size:.92rem;margin-top:6px}
+.res{margin-top:16px;background:var(--soft);border-radius:12px;padding:14px 18px}
+.res .big{font-size:1.7rem;font-weight:800;color:var(--p)}
+:root[data-theme="dark"] .res .big{color:var(--link)}
+.res .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:4px 0;border-bottom:1px solid var(--bd)}
+.res .row:last-child{border-bottom:0}
+.alert{background:rgba(179,38,30,.1);border:1px solid var(--bad);border-left:6px solid var(--bad);padding:10px 14px;border-radius:10px;margin-top:10px}
+.good{background:rgba(27,122,67,.1);border:1px solid var(--ok);border-left:6px solid var(--ok);padding:10px 14px;border-radius:10px;margin-top:10px}
+.cf{display:grid;grid-template-columns:70px 1fr 1fr;gap:8px;align-items:center}
+.cf b{font-size:.92rem}
+.chart{width:100%;height:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px;margin-top:12px}
+.chart text{fill:var(--tx);font-family:inherit}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:.6em .8em;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.tw{overflow-x:auto}
+/* Glossary */
+.term{padding:14px 0;border-bottom:1px solid var(--bd)}
+.term dt{font-weight:800;color:var(--p)}
+:root[data-theme="dark"] .term dt{color:var(--link)}
+.term dd{margin:4px 0 0}
+/* Legal */
+.legal h2{font-size:1.3rem}
+.legal{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:clamp(18px,4vw,36px);margin:20px 0 40px}
+.upd{color:var(--mut);font-size:.92rem}
+/* Footer */
+footer{background:#08333c;color:#d6e6ea;padding:36px 0 26px;margin-top:30px}
+footer a{color:#ffd79b}
+footer h2{color:#fff;font-size:1.05rem;margin:0 0 .6em}
+footer .fgrid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.35em}
+footer .disc{border-top:1px solid rgba(255,255,255,.2);margin-top:24px;padding-top:18px;font-size:.92rem}
+footer .linkbtn{background:none;border:0;color:#ffd79b;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+/* Cookie banner */
+#cb{position:fixed;left:12px;right:12px;bottom:12px;z-index:2000;max-width:760px;margin:0 auto;background:var(--card);color:var(--tx);border:2px solid var(--p);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.3);padding:18px;display:none}
+#cb.show{display:block}
+#cb .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#cb .cfg{display:none;margin-top:12px}
+#cb .cfg.show{display:block}
+#cb .sw{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--bd)}
+#cb .sw input{width:22px;height:22px;min-height:0;margin-top:3px;flex:none}
+#cb .sw label{font-weight:400}
+#top{position:fixed;right:16px;bottom:16px;z-index:1500;display:none}
+#top.show{display:inline-flex}
+body.cbopen #top{bottom:auto;top:80px}
+/* Modal */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:2500;display:flex;align-items:center;justify-content:center;padding:18px}
+.modal{background:var(--card);border-radius:16px;max-width:480px;width:100%;padding:28px;border-top:8px solid var(--a);text-align:center}
+.trophy{color:var(--a)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{#hdr,footer,#cb,#top,.side,#rbar{display:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido" id="skip">Saltar al contenido</a>
+<div id="rbar" aria-hidden="true"></div>
+<header id="hdr">
+  <div class="wrap hbar">
+    <a class="brand" href="#inicio" aria-label="colfrings, ir al inicio">
+      <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0B5563"/><path d="M8 23V12h4v11zm6 0V15h4v8zm6 0V8h4v15z" fill="#F2A541"/></svg>
+      colfrings
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#inicio" data-r="inicio">Inicio</a>
+      <a href="#cursos" data-r="cursos">Cursos</a>
+      <a href="#herramientas" data-r="herramientas">Herramientas</a>
+      <a href="#plantillas" data-r="plantillas">Plantillas</a>
+      <a href="#glosario" data-r="glosario">Glosario</a>
+      <a href="#mi-progreso" data-r="mi-progreso">Mi progreso</a>
+      <a href="#nosotros" data-r="nosotros">Nosotros</a>
+      <a href="#contacto" data-r="contacto">Contacto</a>
+    </nav>
+    <button class="ibtn" id="theme" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"></button>
+    <button class="ibtn" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1"><div id="app"></div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h2>colfrings</h2>
+        <p>Academia online gratuita de educación financiera para emprendedores, freelancers y dueños de pequeños negocios.</p>
+        <p><strong>Titular:</strong> DIEGO ARMANDO CASTRO RIOS<br><strong>Dirección:</strong> Cra. 16 #86A-05, Chapinero, Bogotá, Cundinamarca, Colombia<br><strong>Correo:</strong> <a href="mailto:soporte@colfrings.online">soporte@colfrings.online</a></p>
+      </div>
+      <div>
+        <h2>Aprende</h2>
+        <ul>
+          <li><a href="#cursos">Cursos y lecciones</a></li>
+          <li><a href="#herramientas">Herramientas</a></li>
+          <li><a href="#plantillas">Plantillas</a></li>
+          <li><a href="#glosario">Glosario</a></li>
+          <li><a href="#mi-progreso">Mi progreso</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="#privacidad">Política de privacidad</a></li>
+          <li><a href="#terminos">Términos y condiciones</a></li>
+          <li><a href="#cookies">Política de cookies</a></li>
+          <li><a href="#aviso-legal">Aviso legal</a></li>
+          <li><a href="#politica-editorial">Política editorial</a></li>
+          <li><button type="button" class="linkbtn" id="cookieReopen">Configurar cookies</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disc">
+      <p id="footDisc"></p>
+      <p>© <span id="year"></span> colfrings · colfrings.online · Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<div id="cb" role="dialog" aria-labelledby="cbt" aria-describedby="cbd">
+  <h2 id="cbt" style="margin:0 0 6px;font-size:1.15rem">Tu privacidad importa</h2>
+  <p id="cbd" style="margin:0">Usamos almacenamiento local para recordar tu progreso y tu tema visual. Con tu permiso, también usamos cookies de medición (Google Analytics) y publicidad (Google Ads). Puedes aceptar, rechazar o elegir. Más información en la <a href="#cookies">política de cookies</a>.</p>
+  <div class="cfg" id="cbcfg">
+    <div class="sw"><input type="checkbox" id="ckN" checked disabled><label for="ckN"><strong>Necesarias</strong> — guardan tu elección, tu progreso y tu tema en tu dispositivo. Siempre activas.</label></div>
+    <div class="sw"><input type="checkbox" id="ckA"><label for="ckA"><strong>Analíticas</strong> — Google Analytics: nos ayudan a entender qué contenidos se usan.</label></div>
+    <div class="sw"><input type="checkbox" id="ckP"><label for="ckP"><strong>Publicidad</strong> — Google Ads: medición de campañas y anuncios.</label></div>
+  </div>
+  <div class="row">
+    <button type="button" class="btn" id="cbAcc">Aceptar</button>
+    <button type="button" class="btn out" id="cbRej">Rechazar</button>
+    <button type="button" class="btn out" id="cbCfg" aria-expanded="false">Configurar</button>
+    <button type="button" class="btn amb" id="cbSave" style="display:none">Guardar selección</button>
+  </div>
+</div>
+<button type="button" class="btn amb sm" id="top" aria-label="Volver arriba">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg> Arriba
+</button>
+<div id="modalRoot"></div>
+
+<script>
+'use strict';
+
+const LESSONS = {};
+
+/* ===================== CURSO 1 ===================== */
+LESSONS['1-1'] = {
+obj: 'Entender por qué mezclar el dinero personal con el del negocio distorsiona tus decisiones y qué pasos concretos puedes dar hoy para empezar a separarlos.',
+body: `
+<h3>Qué significa “mezclar” el dinero</h3>
+<p>Mezclar las finanzas ocurre cuando el dinero que entra por tus ventas y el dinero que usas para tu vida diaria viven en el mismo lugar: la misma cuenta, el mismo bolsillo o la misma billetera digital. Pagas el mercado con lo que cobró el negocio, compras insumos con lo que era para el arriendo de tu casa, y al final del mes no sabes cuánto ganó realmente tu emprendimiento ni cuánto gastaste tú como persona.</p>
+<p>Es el error más común porque al comienzo parece lógico: eres una sola persona, tienes una sola cuenta y los ingresos del negocio son, en la práctica, tus ingresos. El problema aparece cuando necesitas responder preguntas simples: ¿el negocio da ganancia?, ¿puedo subirme el sueldo?, ¿puedo comprar una máquina nueva?, ¿cuánto debo apartar para pagar mis obligaciones? Sin separación, cualquier respuesta es una suposición.</p>
+
+<h3>Los costos ocultos de no separar</h3>
+<p><strong>1. No sabes si ganas o pierdes.</strong> Un negocio puede parecer saludable porque “siempre hay plata en la cuenta”, cuando en realidad esa plata se está yendo en gastos personales que el negocio no debería cargar, o al revés: el negocio puede estar cubriendo gastos tuyos y por eso nunca crece.</p>
+<p><strong>2. Tomas malas decisiones de precio.</strong> Si no conoces los costos reales de tu actividad, es fácil cobrar de menos. Un precio bajo se compensa con más horas de trabajo, y esa fatiga se confunde con “falta de ventas”.</p>
+<p><strong>3. Pierdes información para tus obligaciones.</strong> Cuando llegue el momento de organizar tus documentos, presentar declaraciones o pedir una referencia ante una entidad, tener todo mezclado obliga a reconstruir meses de movimientos. Es lento, genera errores y a veces es imposible.</p>
+<p><strong>4. Se confunden los límites emocionales.</strong> Cuando el dinero del negocio y el personal son uno solo, un mal mes del negocio se siente como una crisis familiar, y un gasto personal se siente como “robarle” al negocio. Separar reduce esa tensión porque cada decisión tiene un lugar claro.</p>
+
+<h3>Los tres pasos mínimos para empezar</h3>
+<p>No necesitas un sistema complejo ni un software. Con tres decisiones sencillas ya das un salto enorme:</p>
+<ol>
+<li><strong>Un lugar exclusivo para el dinero del negocio.</strong> Puede ser una cuenta distinta, un producto bancario aparte o, como mínimo, una billetera digital dedicada. Lo importante es que todo ingreso por ventas llegue allí y todo gasto del negocio salga de allí.</li>
+<li><strong>Una regla de retiro.</strong> Tú no “sacas” plata del negocio cuando la necesitas; te transfieres un monto acordado, en fechas definidas. En la siguiente lección aprenderás a calcular ese monto.</li>
+<li><strong>Un registro simple.</strong> Una hoja de cálculo o un cuaderno donde anotes qué entró y qué salió, con fecha y concepto. No hace falta que sea bonito; hace falta que sea constante.</li>
+</ol>
+<p>Si hoy todo está mezclado, no intentes arreglar el pasado. Elige una fecha de inicio —por ejemplo, el primer día del próximo mes— y desde ahí aplica el nuevo orden. Los meses anteriores puedes reconstruirlos luego, con calma, como ejercicio de aprendizaje.</p>
+
+<h3>Errores frecuentes al separar</h3>
+<ul>
+<li><strong>Separar solo en teoría.</strong> Tener dos cuentas pero pagar todo desde la misma por comodidad. La separación solo funciona si se usa.</li>
+<li><strong>“Prestarte” sin anotar.</strong> Si en alguna ocasión debes sacar dinero extra del negocio, anótalo como un retiro y define cómo lo compensarás. Lo que no se anota se olvida.</li>
+<li><strong>Esperar a vender más.</strong> Separar no depende del tamaño. Quien factura poco necesita el orden tanto como quien factura mucho, porque tiene menos margen de error.</li>
+</ul>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas y sirven solo para aprender.</em></p>
+<p>Marcela vende bizcochos por encargo desde su casa. En un mes cobra 2.400.000 pesos, todos consignados en su cuenta personal. Ese mismo mes paga 900.000 en ingredientes y empaques, 350.000 en gas y transporte de entregas, y 1.100.000 en el arriendo y el mercado de su hogar. Al final queda con 50.000 pesos y siente que “vendió bien pero no rinde”.</p>
+<p>Cuando separa, descubre que el negocio generó 2.400.000 − 900.000 − 350.000 = 1.150.000 pesos de ganancia antes de pagarse algo a sí misma, y que sus gastos personales fueron 1.100.000. No hay un misterio: el negocio da para vivir, pero con muy poco margen para crecer. Esa claridad le permite decidir si ajusta precios o reduce costos, algo que antes no podía ver.</p>`,
+pr: `Esta semana elige el lugar exclusivo para el dinero de tu negocio (cuenta, producto bancario o billetera digital) y anota en una hoja tres datos: cuál es, desde qué fecha lo usarás y qué gastos del negocio pagarás solo desde allí. Luego haz una lista de 5 gastos personales que hoy pagas con dinero del negocio.`,
+q: [
+{q:'¿Cuál es el principal problema de mezclar el dinero personal y el del negocio?', o:['Que se pagan más comisiones','Que no puedes saber si el negocio realmente gana o pierde','Que es ilegal tener una sola cuenta'], a:1, e:'Sin separación no hay información confiable sobre los resultados del negocio, y todas las decisiones de precio y crecimiento se basan en suposiciones.'},
+{q:'¿Qué debería hacer una persona que hoy tiene todo mezclado?', o:['Esperar a vender más para empezar a ordenar','Reconstruir todo el pasado antes de seguir adelante','Elegir una fecha de inicio y aplicar el nuevo orden desde ahí'], a:2, e:'Lo más práctico es empezar desde una fecha concreta. El pasado puede reconstruirse después, sin frenar el avance.'},
+{q:'¿Cuál de estas es una de las tres decisiones mínimas para empezar a separar?', o:['Contratar un software contable costoso','Crear una regla de retiro con un monto y fechas definidas','Dejar de registrar los gastos pequeños'], a:1, e:'La regla de retiro evita sacar dinero al azar y es la base del “sueldo” del emprendedor, tema de la siguiente lección.'}
+]};
+
+LESSONS['1-2'] = {
+obj: 'Aprender a definir un sueldo realista para ti como emprendedor y a transferírtelo de forma ordenada, sin vaciar la caja del negocio.',
+body: `
+<h3>Por qué necesitas un sueldo y no “lo que sobre”</h3>
+<p>Muchos emprendedores viven de lo que va quedando: si el mes fue bueno, gastan más; si fue flojo, se aprietan o recurren a deudas. Esa irregularidad hace difícil planear incluso lo básico. Un sueldo es un monto definido que el negocio te paga por tu trabajo, de forma periódica, sin importar si esta semana entraron dos o diez ventas. El negocio absorbe la variación; tú recibes estabilidad.</p>
+<p>Además, el sueldo convierte tu trabajo en un costo visible. Mientras no te pagues, tu tiempo parece gratis y el negocio luce más rentable de lo que es. Cuando te asignas un sueldo, descubres si de verdad el negocio puede sostener una persona trabajando en él.</p>
+
+<h3>Cómo calcular un sueldo realista</h3>
+<p>Parte de abajo hacia arriba, con tres pasos:</p>
+<ol>
+<li><strong>Calcula tus gastos personales mensuales.</strong> Vivienda, alimentación, transporte, servicios, salud, educación y cualquier cuota que ya tengas. Revisa tres meses de movimientos para no olvidar gastos que aparecen de vez en cuando.</li>
+<li><strong>Agrega un margen para imprevistos personales.</strong> Una referencia sencilla es sumar entre 5 % y 10 % para gastos no planeados. Es una guía educativa, no una regla fija: ajústala a tu situación.</li>
+<li><strong>Compara con lo que el negocio puede pagar.</strong> Mira la ganancia promedio mensual de los últimos meses, ya descontados los costos del negocio. Si tu sueldo ideal supera esa ganancia, tienes dos opciones honestas: aumentar ingresos o reducir costos, y mientras tanto asignarte un sueldo menor, aunque sea incómodo.</li>
+</ol>
+<p>Un sueldo que el negocio no puede pagar no es un sueldo: es una deuda disfrazada con la caja del negocio. Es preferible un monto modesto y sostenible que uno alto que debilite las reservas.</p>
+
+<h3>Cómo y cuándo pagártelo</h3>
+<p>Define una frecuencia que se parezca a tus gastos: si tus pagos fuertes son mensuales, una transferencia mensual; si manejas el día a día con efectivo, quizá quincenal o semanal. Hazlo siempre el mismo día y por el mismo medio, de la cuenta del negocio a tu cuenta personal. La transferencia deja un rastro claro y evita el “saqué un poco para esto”.</p>
+<p>Si el negocio no alcanza a pagar el sueldo completo en un mes flojo, no lo compenses con retiros sueltos. Paga lo que se pueda según una regla escrita, por ejemplo un porcentaje fijo de los ingresos del mes con un mínimo, y anota la diferencia como pendiente. Esa transparencia te ayuda a ver el verdadero estado del negocio.</p>
+
+<h3>Sueldo, ganancia y reinversión</h3>
+<p>El sueldo es el pago por tu trabajo. La ganancia es lo que queda después de pagar costos del negocio <em>y</em> tu sueldo. Esa ganancia puede quedarse en el negocio como reserva, usarse para reinvertir (mejores herramientas, más inventario, formación) o, cuando haya un colchón saludable, retirarse como excedente. Mantener estas tres ideas separadas evita confundir “me pagué” con “el negocio ganó”.</p>
+<p>Revisa tu sueldo cada tres o seis meses. Si el negocio mejora de forma sostenida, ajústalo gradualmente. No lo subas por un solo mes bueno.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Julián es diseñador gráfico independiente. Sus gastos personales suman 2.200.000 pesos al mes y agrega 8 % para imprevistos: 2.200.000 × 1,08 = 2.376.000. Revisa los últimos cuatro meses y ve que, después de pagar software, internet y su espacio de trabajo, el negocio dejó en promedio 2.900.000 pesos al mes, con variaciones entre 1.800.000 y 3.700.000.</p>
+<p>Decide asignarse un sueldo de 2.300.000 pesos, el día 5 de cada mes. Los meses buenos, la diferencia (hasta unos 600.000 pesos) se queda como reserva del negocio. En un mes de 1.800.000, el sueldo se paga igual desde esa reserva y él lo anota; así la variación no desordena su vida personal.</p>`,
+pr: `Calcula tu sueldo ideal en tres líneas: (1) suma tus gastos personales de los últimos tres meses y sácales el promedio, (2) agrega un margen para imprevistos, (3) compáralo con la ganancia promedio de tu negocio. Escribe la fecha en que te harás la primera transferencia.`,
+q: [
+{q:'¿Qué ventaja principal tiene asignarte un sueldo fijo como emprendedor?', o:['El negocio absorbe la variación de las ventas y tú recibes estabilidad','Pagas menos costos en el negocio','Ya no necesitas llevar registros'], a:0, e:'El sueldo estabiliza tus finanzas personales y vuelve visible el costo de tu trabajo en el negocio.'},
+{q:'Si tu sueldo ideal es mayor que la ganancia que genera el negocio, ¿qué es lo más sensato?', o:['Pagarte de todas formas el sueldo ideal con la caja del negocio','Asignarte un monto sostenible mientras aumentas ingresos o reduces costos','Dejar de pagarte por completo'], a:1, e:'Un sueldo que el negocio no puede sostener debilita las reservas. Es mejor un monto realista y mejorarlo con el tiempo.'},
+{q:'¿Cuál es la diferencia entre sueldo y ganancia?', o:['Son lo mismo con distinto nombre','El sueldo paga tu trabajo; la ganancia es lo que queda tras costos y sueldo','La ganancia es lo que te pagas cada mes'], a:1, e:'La ganancia aparece después de pagar costos del negocio y tu sueldo. Puede reinvertirse o quedar como reserva.'}
+]};
+
+LESSONS['1-3'] = {
+obj: 'Conocer qué cuentas y registros básicos necesita un negocio pequeño y cómo llevarlos de forma sencilla y constante.',
+body: `
+<h3>Registrar no es complicarse</h3>
+<p>Llevar registros suena a trabajo de contadores, pero para un negocio pequeño se reduce a responder cada día tres preguntas: ¿cuánto entró?, ¿cuánto salió? y ¿para qué fue? Un registro útil es el que realmente se mantiene al día, así que prioriza la sencillez sobre la perfección. Una hoja de cálculo bien ordenada supera a un sistema sofisticado que abandonas en dos semanas.</p>
+
+<h3>Las cuentas básicas</h3>
+<p>Piensa en “cuentas” como cajones donde guardas la información, no necesariamente como cuentas bancarias:</p>
+<ul>
+<li><strong>Caja y bancos:</strong> dónde está el dinero del negocio hoy (efectivo, cuenta, billetera digital). Es la primera cifra que debes poder decir de memoria.</li>
+<li><strong>Ingresos:</strong> todo lo que el negocio cobra por sus productos o servicios. Conviene separarlos por tipo de producto o cliente para saber qué te rinde más.</li>
+<li><strong>Costos directos:</strong> lo que cuesta producir o entregar lo que vendes (materiales, comisiones por venta, empaques, subcontratación).</li>
+<li><strong>Gastos de operación:</strong> lo necesario para que el negocio funcione aunque no venda (arriendo, internet, software, publicidad, transporte).</li>
+<li><strong>Por cobrar:</strong> lo que clientes te deben. Aunque no sea dinero en tu mano, es dinero que debes seguir.</li>
+<li><strong>Por pagar:</strong> lo que tú debes a proveedores u otros.</li>
+</ul>
+
+<h3>El registro mínimo: un libro de movimientos</h3>
+<p>Empieza con una tabla de seis columnas: <strong>fecha</strong>, <strong>concepto</strong>, <strong>categoría</strong>, <strong>tipo</strong> (ingreso o gasto), <strong>valor</strong> y <strong>medio de pago</strong>. Cada movimiento es una fila. Al final del mes, sumas por categoría y obtienes un resumen que te dice dónde se va el dinero y qué productos aportan más.</p>
+<p>Elige pocas categorías y mantenlas: entre 8 y 12 son suficientes. Demasiadas categorías generan dudas al registrar y hacen que dejes de hacerlo. Si dudas entre dos, elige siempre la misma regla.</p>
+
+<h3>Respaldos y hábitos</h3>
+<p>Un registro vale tanto como su respaldo. Si usas una hoja de cálculo en línea, revisa que tengas acceso con tu cuenta; si usas un archivo local, guarda una copia mensual en otro lugar. Anota cada movimiento el mismo día o, como máximo, al final de la semana. Acumular un mes de recibos para registrarlos de golpe es la mejor manera de equivocarte y de desanimarte.</p>
+<p>Conserva los soportes: facturas, recibos, comprobantes de transferencia. No necesitas entender todavía cómo se usan ante cada autoridad; solo guárdalos de forma ordenada, que es lo que veremos en una lección posterior.</p>
+
+<h3>Cómo leer tus registros</h3>
+<p>Al cerrar el mes calcula tres números: ingresos totales, costos y gastos totales, y la diferencia entre ambos. Luego compara con el mes anterior. No busques conclusiones definitivas con un solo mes; busca tendencias. ¿Qué gasto crece más rápido que tus ventas? ¿Qué producto vende mucho pero deja poco? Esas preguntas son el verdadero propósito de llevar cuentas.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Andrés tiene un pequeño taller de reparación de bicicletas. Usa una hoja con las categorías: repuestos, mano de obra, arriendo del local, servicios, transporte, herramientas, publicidad y otros. En una semana registra 14 movimientos. Al cierre del mes suma: ingresos 3.600.000; repuestos 1.250.000; arriendo y servicios 900.000; transporte, herramientas y otros 280.000.</p>
+<p>La diferencia es 3.600.000 − 2.430.000 = 1.170.000 pesos. Al mirar por categoría, nota que los repuestos pesan más de un tercio de sus ingresos y que algunos arreglos baratos le dejan casi nada. Con esa información decide revisar cuánto cobra por mano de obra en reparaciones sencillas, algo imposible sin registros.</p>`,
+pr: `Crea hoy un libro de movimientos con las seis columnas (fecha, concepto, categoría, tipo, valor y medio de pago) en una hoja de cálculo. Puedes descargar la plantilla “Registro de ingresos y gastos” en la sección Plantillas. Anota todos los movimientos de los últimos 7 días y elige entre 8 y 12 categorías.`,
+q: [
+{q:'¿Cuáles son las tres preguntas básicas que responde un registro diario?', o:['Cuánto entró, cuánto salió y para qué','Cuánto debo, cuánto me deben y a quién','Cuánto gané, cuánto invertí y cuánto ahorré'], a:0, e:'Con fecha, valor y concepto de cada movimiento ya tienes la base de cualquier análisis posterior.'},
+{q:'¿Por qué conviene limitarse a unas 8 a 12 categorías?', o:['Porque la ley no permite más','Porque demasiadas categorías generan dudas y hacen que abandones el registro','Porque así se paga menos en impuestos'], a:1, e:'La constancia es más importante que el detalle. Pocas categorías claras se mantienen mejor en el tiempo.'},
+{q:'¿Qué conviene hacer con los soportes (facturas, recibos, comprobantes)?', o:['Botarlos una vez los registras','Conservarlos de forma ordenada','Guardarlos solo si el valor es muy alto'], a:1, e:'Los soportes respaldan tus registros. Guardarlos con orden te ahorra tiempo y problemas más adelante.'}
+]};
+
+LESSONS['1-4'] = {
+obj: 'Construir una rutina semanal de 30 minutos que te mantenga al día con el dinero del negocio y te permita decidir con información.',
+body: `
+<h3>Por qué una rutina semanal</h3>
+<p>Los problemas de dinero rara vez aparecen de golpe; suelen crecer en silencio durante semanas: un cliente que no paga, un gasto que sube, un impuesto que se acerca. Revisar tus finanzas una vez a la semana es suficiente para detectar esos movimientos a tiempo sin convertir el tema en una obsesión. Treinta minutos fijos, en el mismo día y a la misma hora, funcionan mejor que dos horas “cuando haya tiempo”.</p>
+<p>La clave es que sea corta, concreta y repetible. Si la rutina te toma demasiado, la abandonarás. Si es tan corta que no ves nada útil, también. Treinta minutos es un buen punto de equilibrio para empezar.</p>
+
+<h3>La rutina paso a paso</h3>
+<p><strong>Minutos 0 a 5: prepara y concilia el efectivo.</strong> Reúne los comprobantes de la semana, revisa el saldo real de tus cuentas y de la caja. Anota cualquier diferencia entre lo que esperabas y lo que hay. Las diferencias pequeñas se explican fácil hoy y son un misterio en un mes.</p>
+<p><strong>Minutos 5 a 15: registra y clasifica.</strong> Pasa al libro de movimientos todo lo que falte: ventas, compras, pagos. Asigna cada movimiento a su categoría. Si algo no sabes dónde ponerlo, anótalo como “por revisar” y resuélvelo antes de cerrar el mes.</p>
+<p><strong>Minutos 15 a 20: revisa lo que te deben y lo que debes.</strong> Mira la lista de clientes pendientes de pago y decide a quién contactar esta semana. Revisa también los pagos próximos a proveedores y obligaciones para los siguientes quince días.</p>
+<p><strong>Minutos 20 a 25: mira cuatro números.</strong> Ingresos de la semana, gastos de la semana, saldo disponible y pagos próximos. Compáralos con la semana anterior. No necesitas gráficos: basta ver si algo cambió mucho.</p>
+<p><strong>Minutos 25 a 30: decide y programa.</strong> Define una acción para la próxima semana: llamar a un cliente, aplazar una compra, mover dinero a la reserva, cotizar un proveedor. Una sola acción clara vale más que diez intenciones.</p>
+
+<h3>Cómo mantener el hábito</h3>
+<ul>
+<li><strong>Agéndala como una cita.</strong> Ponla en tu calendario con alarma. Un viernes por la tarde o un lunes temprano suelen funcionar bien.</li>
+<li><strong>Usa una lista de control.</strong> En la sección Plantillas encontrarás una lista semanal que puedes descargar y marcar.</li>
+<li><strong>Prepara el entorno.</strong> Ten a mano la hoja de registros y una carpeta de comprobantes para no perder tiempo buscando.</li>
+<li><strong>Celebra lo pequeño.</strong> Si lograste hacerla cuatro semanas seguidas, ya tienes un hábito en formación.</li>
+</ul>
+<p>Al final de cada mes, usa una de las revisiones para hacer un cierre más profundo: totales por categoría, comparación con el mes anterior y ajuste de tu sueldo o de tu reserva si hace falta.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Camila ofrece clases particulares de inglés. Cada viernes a las 4:00 p. m. dedica 30 minutos a su revisión. Un viernes concilia su billetera digital y nota que hay una transferencia de 60.000 pesos sin identificar; la ubica en un mensaje de una alumna y la registra. Luego ve que dos familias tienen pagos pendientes desde hace 10 días y decide escribirles el lunes.</p>
+<p>Al comparar cifras, nota que el gasto en plataformas digitales subió respecto a semanas anteriores. Programa una acción: revisar si usa todas las suscripciones. Esa pequeña revisión le permite cancelar una herramienta que no usaba y recuperar un gasto mensual fijo.</p>`,
+pr: `Elige hoy el día y la hora de tu revisión semanal de 30 minutos y agéndala en tu calendario con alarma. Descarga la “Lista de control financiero semanal” desde Plantillas y haz tu primera revisión completa durante los próximos siete días.`,
+q: [
+{q:'¿Cuánto debería durar la rutina financiera semanal propuesta?', o:['Unos 30 minutos, siempre en el mismo día y hora','Cuatro horas una vez al mes','Cinco minutos cuando recuerdes'], a:0, e:'Una rutina corta y fija se mantiene mejor que una larga y esporádica.'},
+{q:'¿Qué conviene hacer con un movimiento que no sabes en qué categoría poner?', o:['Borrarlo del registro','Anotarlo como “por revisar” y resolverlo antes de cerrar el mes','Ponerlo siempre en “otros” sin mirar'], a:1, e:'Marcarlo como pendiente evita perder información y te recuerda aclararlo a tiempo.'},
+{q:'¿Cuál es el cierre ideal de la revisión semanal?', o:['Definir una acción concreta para la semana siguiente','Revisar el pasado sin concluir nada','Cambiar todas las categorías'], a:0, e:'Una sola acción clara convierte la revisión en decisiones y evita que quede en una simple lectura de números.'}
+]};
+
+
+/* ===================== CURSO 2 ===================== */
+LESSONS['2-1'] = {
+obj: 'Distinguir los costos fijos de los variables, identificar cuáles tiene tu negocio y entender por qué esta diferencia es la base de tus precios.',
+body: `
+<h3>Qué es un costo</h3>
+<p>Un costo es todo dinero que el negocio debe gastar para producir, vender y entregar lo que ofrece. Entender los costos es el primer paso para fijar precios que cubran tu operación y dejen algo para ti. Los costos se agrupan en dos grandes familias según su comportamiento: los fijos y los variables.</p>
+
+<h3>Costos fijos</h3>
+<p>Los costos fijos son los que pagas aproximadamente el mismo valor cada periodo, sin importar cuánto vendas en ese mes. Si no vendes nada, igual debes pagarlos. Ejemplos típicos son el arriendo del local, el internet, las suscripciones de software, el seguro, el sueldo base de un empleado o el tuyo propio, y las cuotas de un crédito que ya tengas.</p>
+<p>La palabra “fijo” no significa que nunca cambien, sino que no dependen del volumen de ventas. El arriendo puede subir una vez al año, pero no cambia por vender 10 o 100 unidades. Estos costos son los que determinan cuánto necesitas vender solo para “no perder”, tema que verás en la lección sobre punto de equilibrio.</p>
+
+<h3>Costos variables</h3>
+<p>Los costos variables cambian en proporción a lo que vendes. Si vendes más, gastas más; si no vendes, no gastas. Ejemplos: materia prima, empaques, comisiones por venta, envíos que pagas por pedido, comisión de una plataforma de pagos o la hora de un ayudante contratado por encargo.</p>
+<p>Una forma práctica de identificarlos es preguntar: “si mañana vendo una unidad más, ¿este gasto aumenta?”. Si la respuesta es sí, probablemente sea variable. Si la respuesta es no, probablemente sea fijo.</p>
+
+<h3>Casos intermedios</h3>
+<p>Algunos costos son mixtos: una parte fija y otra variable. El servicio de energía de un taller tiene un cargo básico (fijo) más un consumo que depende del trabajo realizado (variable). Un plan de telefonía con minutos adicionales funciona igual. Para el análisis, sepáralos en sus dos partes o clasifícalos según el componente dominante, pero mantén tu criterio constante.</p>
+<p>También existen costos “escalonados”: son fijos hasta cierto nivel y luego saltan. Por ejemplo, un local puede alcanzar para atender hasta cierto número de clientes; si creces más, necesitas otro espacio y el costo fijo sube de golpe.</p>
+
+<h3>Cómo usar esta clasificación</h3>
+<ol>
+<li><strong>Lista todos los gastos de un mes típico</strong> y clasifícalos en fijos y variables.</li>
+<li><strong>Suma por separado cada grupo.</strong> Obtienes costos fijos totales y costo variable por unidad (total variable dividido entre unidades vendidas).</li>
+<li><strong>Compara con tus ventas.</strong> Los costos fijos altos exigen volumen; los variables altos exigen buen margen por unidad.</li>
+</ol>
+<p>Un negocio con costos fijos bajos tiene más flexibilidad: puede soportar meses flojos. Uno con costos variables bajos gana más con cada venta adicional. Conocer tu estructura te ayuda a decidir si te conviene crecer, reducir gastos o ajustar precios.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Lucía fabrica velas aromáticas. Cada mes paga 400.000 de arriendo de un pequeño taller, 60.000 de internet y 90.000 de herramientas de diseño: costos fijos de 550.000 pesos. Por cada vela gasta 4.500 en cera y esencia, 1.200 en el frasco y 800 en empaque y etiqueta: costos variables de 6.500 pesos por unidad.</p>
+<p>Si en un mes produce y vende 200 velas, sus costos variables son 200 × 6.500 = 1.300.000 y sus costos totales 1.850.000 pesos. Si vende solo 50, los variables bajan a 325.000, pero los fijos siguen siendo 550.000. Ese contraste muestra por qué un mes flojo pesa tanto: los costos fijos no desaparecen.</p>`,
+pr: `Toma tus gastos del último mes y clasifícalos en dos columnas: fijos y variables. Suma cada columna. Después divide el total variable entre las unidades (o servicios) que vendiste para obtener un costo variable aproximado por unidad.`,
+q: [
+{q:'¿Cuál de estos es un costo fijo típico?', o:['La materia prima de cada producto','El arriendo del local','La comisión por cada venta'], a:1, e:'El arriendo se paga aunque no vendas nada. La materia prima y las comisiones crecen con las ventas.'},
+{q:'Una buena pregunta para identificar un costo variable es:', o:['¿Este gasto es muy alto?','Si vendo una unidad más, ¿este gasto aumenta?','¿Lo pago con tarjeta?'], a:1, e:'Si el gasto aumenta con cada unidad adicional vendida, se comporta como variable.'},
+{q:'¿Qué ocurre con los costos fijos en un mes de ventas bajas?', o:['Desaparecen','Se reducen proporcionalmente','Siguen siendo los mismos'], a:2, e:'Los costos fijos no dependen del volumen; por eso los meses flojos son tan exigentes.'}
+]};
+
+LESSONS['2-2'] = {
+obj: 'Aprender un método paso a paso para calcular el precio de un producto o servicio que cubra tus costos, tu sueldo y deje un margen razonable.',
+body: `
+<h3>El precio no es “lo que cobra la competencia”</h3>
+<p>Mirar a la competencia es útil como referencia, pero no es un método. Cada negocio tiene costos, ubicación, calidad y público distintos. Si copias un precio sin conocer tus números, puedes terminar cobrando menos de lo que te cuesta hacer el trabajo. Un precio sano debe cubrir al menos tres cosas: el costo de lo que vendes, una parte de los costos fijos del negocio y un margen para ti y para reinvertir.</p>
+
+<h3>Paso 1: calcula el costo variable por unidad</h3>
+<p>Suma todo lo que gastas cada vez que produces o entregas una unidad: materiales, empaque, comisiones, envío si lo pagas tú. Incluye desperdicios habituales (por ejemplo, lo que se daña o sobra). Si produces por lotes, divide el costo del lote entre las unidades que salen.</p>
+
+<h3>Paso 2: asigna una parte de los costos fijos</h3>
+<p>Estima cuántas unidades vendes en un mes típico y divide tus costos fijos mensuales entre esa cantidad. Obtienes el costo fijo por unidad. Es una aproximación: si vendes más, ese valor baja; si vendes menos, sube. Úsalo con un escenario prudente, no con el mejor mes.</p>
+
+<h3>Paso 3: suma tu trabajo</h3>
+<p>Si el producto o servicio requiere tu tiempo, incluye el valor de esas horas. Aquí es donde muchos emprendedores se “regalan” el trabajo. Si tu sueldo definido es parte de los costos fijos, ya está incluido; si no, agrégalo por separado según el tiempo que toma cada unidad.</p>
+
+<h3>Paso 4: define el margen</h3>
+<p>El costo total por unidad es la suma de los tres pasos anteriores. Sobre ese costo agregas el margen de ganancia que quieres obtener para reinvertir, cubrir imprevistos y hacer crecer el negocio. Existen dos formas de expresarlo, y conviene no confundirlas:</p>
+<ul>
+<li><strong>Margen sobre el precio:</strong> la ganancia dividida entre el precio de venta. Si vendes a 100 y ganas 30, el margen es 30 %.</li>
+<li><strong>Recargo (markup) sobre el costo:</strong> la ganancia dividida entre el costo. Si cuesta 70 y ganas 30, el recargo es aproximadamente 42,9 %.</li>
+</ul>
+<p>Para obtener un precio con un margen deseado sobre el precio, usa: <strong>precio = costo total ÷ (1 − margen)</strong>. Si el costo es 70 y quieres 30 % de margen: 70 ÷ 0,70 = 100.</p>
+
+<h3>Paso 5: contrasta con el mercado y con tu cliente</h3>
+<p>Una vez tengas el precio calculado, compáralo con lo que el mercado paga por algo similar. Si estás muy por encima, revisa qué valor adicional ofreces (calidad, servicio, rapidez) o qué costos puedes bajar. Si estás por debajo, no lo subas sin pensar, pero tampoco lo mantengas bajo por miedo: un precio que no cubre tus costos no es una estrategia, es una pérdida programada.</p>
+<p>Recuerda considerar los impuestos que correspondan a tu actividad; en la lección 4.2 verás nociones generales. Para decisiones concretas consulta siempre a un contador.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Paula fabrica bolsos de tela. Costo variable por bolso (tela, cierres, hilo, etiqueta): 18.000 pesos. Sus costos fijos mensuales (taller, internet, herramientas) suman 600.000 y, en un mes prudente, vende 60 bolsos: 10.000 pesos de costo fijo por unidad. Además, cada bolso requiere 1,5 horas de su trabajo, que ella valora en 8.000 la hora (todavía no incluyó su sueldo en los fijos): 12.000 pesos.</p>
+<p>Costo total por bolso: 18.000 + 10.000 + 12.000 = 40.000 pesos. Con un margen deseado de 25 % sobre el precio: 40.000 ÷ 0,75 = 53.333, que redondea a 54.000 pesos. Al compararlo con el mercado ve que bolsos similares se ofrecen entre 50.000 y 65.000, por lo que su precio es competitivo y sostenible.</p>`,
+pr: `Escoge un producto o servicio que vendas y calcula su precio con los cinco pasos: costo variable, parte de costos fijos, tu trabajo, margen y contraste con el mercado. Compara el resultado con el precio que cobras hoy y escribe cuánto margen real tienes.`,
+q: [
+{q:'¿Cuál es la fórmula para obtener un precio con un margen deseado sobre el precio de venta?', o:['Costo total × margen','Costo total ÷ (1 − margen)','Costo total − margen'], a:1, e:'Si el costo es 70 y quieres 30 % de margen sobre el precio: 70 ÷ 0,70 = 100.'},
+{q:'¿Qué costos se incluyen al calcular el costo total por unidad?', o:['Solo el costo de los materiales','Costo variable, parte de los costos fijos y el valor de tu trabajo','Únicamente los impuestos'], a:1, e:'Un precio sano cubre costos variables, una parte proporcional de los fijos y tu trabajo, y deja margen.'},
+{q:'Si tu precio calculado queda muy por encima del mercado, lo más razonable es:', o:['Bajarlo sin revisar nada','Revisar qué valor adicional ofreces y qué costos puedes reducir','Ignorar el mercado'], a:1, e:'Un ajuste informado puede venir de mostrar más valor o de reducir costos, no de regalar margen.'}
+]};
+
+LESSONS['2-3'] = {
+obj: 'Calcular una tarifa por hora realista como freelancer, entendiendo que no todas las horas que trabajas son horas que puedes cobrar.',
+body: `
+<h3>El error de dividir el sueldo entre 160 horas</h3>
+<p>Muchos freelancers calculan su tarifa pensando en un empleo de tiempo completo: si quieren ganar 3.000.000 al mes y un mes tiene unas 160 horas laborales, cobran 18.750 la hora. El problema es que como independiente no pasas 160 horas facturando. Una parte de tu tiempo se va en conseguir clientes, responder mensajes, enviar cotizaciones, hacer tus registros, estudiar y descansar. Esas horas son indispensables, pero nadie las paga directamente.</p>
+
+<h3>Horas totales frente a horas facturables</h3>
+<p>Las <strong>horas facturables</strong> son las que realmente dedicas a trabajo pagado por un cliente. Para estimarlas, parte de tus horas semanales de trabajo y réstales el tiempo administrativo, de prospección y de formación. Es común que solo entre 50 % y 70 % del tiempo sea facturable, aunque depende de cada actividad; sé honesto y mide tus propias semanas durante un par de meses.</p>
+<p>A esto súmale las vacaciones, días festivos, enfermedades y semanas con poca demanda. Si planeas descansar unas semanas al año, esas semanas no generan ingresos, por lo que el resto debe sostener todo el año.</p>
+
+<h3>La fórmula básica</h3>
+<p>La tarifa por hora se calcula con tres elementos:</p>
+<ol>
+<li><strong>Ingreso mensual deseado:</strong> tu sueldo objetivo.</li>
+<li><strong>Gastos mensuales del negocio:</strong> software, equipos, internet, espacio de trabajo, publicidad, contabilidad y similares.</li>
+<li><strong>Horas facturables al mes:</strong> las que realmente puedes cobrar.</li>
+</ol>
+<p><strong>Tarifa por hora = (ingreso deseado + gastos del negocio) ÷ horas facturables.</strong> Si quieres considerar una reserva para impuestos, imprevistos y meses flojos, divide el resultado del numerador entre (1 − porcentaje de reserva). Puedes comprobarlo en la herramienta “Calculadora de precio por hora” de este sitio.</p>
+
+<h3>De la tarifa por hora al precio de un proyecto</h3>
+<p>Una vez tengas tu tarifa, úsala para estimar proyectos: calcula cuántas horas tomará el trabajo, incluyendo reuniones, revisiones y correcciones razonables, y multiplica. Agrega un margen para imprevistos del cliente (cambios de alcance, demoras en respuestas). Después puedes cotizar por proyecto o por hora; lo importante es que tu precio por proyecto respete tu tarifa.</p>
+<p>Define también el alcance por escrito: qué incluye, cuántas rondas de cambios y qué se cobra aparte. Un alcance difuso es la causa principal de proyectos que terminan pagándose a una fracción de la tarifa planeada.</p>
+
+<h3>Revisar y ajustar</h3>
+<p>Tu tarifa no es definitiva. Revísala cada seis meses según tu experiencia, demanda y costos. Si estás siempre lleno de trabajo y rechazas clientes, probablemente puedes cobrar más. Si pasas semanas sin trabajo, revisa tu oferta, tu mensaje y tus canales antes de bajar el precio.</p>
+<p>Ten en cuenta también que no todos los clientes valoran lo mismo. Algunos priorizan el menor precio y otros la confianza, la rapidez o la especialización. Si tu tarifa calculada es alta para ciertos clientes, no significa que esté mal: puede indicar que debes enfocarte en quienes sí valoran lo que ofreces y comunicar con claridad los resultados que entregas.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Sofía es traductora independiente. Quiere ganar 3.200.000 pesos al mes. Sus gastos del negocio (software de traducción, internet, equipo y contabilidad) suman 400.000. Trabaja 40 horas por semana, pero solo unas 25 son facturables (el resto es administración, búsqueda de clientes y formación): unas 100 horas al mes.</p>
+<p>Sin reserva: (3.200.000 + 400.000) ÷ 100 = 36.000 pesos por hora. Si además aparta 15 % para impuestos e imprevistos: 3.600.000 ÷ 0,85 = 4.235.294, que dividido entre 100 horas da unos 42.353 pesos por hora. Un proyecto de 12 horas debería cotizarse en torno a 508.000 pesos antes de considerar márgenes adicionales por cambios de alcance.</p>`,
+pr: `Durante una semana, anota cuántas horas trabajas y cuántas son realmente facturables. Luego usa la herramienta “Calculadora de precio por hora” con tus datos y compara el resultado con lo que cobras hoy.`,
+q: [
+{q:'¿Por qué no es correcto dividir tu ingreso deseado entre todas las horas laborales del mes?', o:['Porque no todas las horas son facturables','Porque los clientes no pagan por hora','Porque las tarifas están reguladas'], a:0, e:'Una parte de tu tiempo se va en prospección, administración y formación, horas que no se facturan directamente.'},
+{q:'¿Cuál es la fórmula básica de la tarifa por hora?', o:['(Ingreso deseado + gastos del negocio) ÷ horas facturables','Ingreso deseado ÷ días del mes','Gastos del negocio × horas totales'], a:0, e:'La tarifa debe cubrir tu ingreso deseado y los costos de operar, repartidos entre las horas realmente cobrables.'},
+{q:'Si estás siempre lleno de trabajo y rechazas clientes, lo más probable es que:', o:['Tu tarifa sea demasiado alta','Puedas revisar tu tarifa al alza','Debas trabajar más horas'], a:1, e:'La demanda alta es una señal para revisar precios, siempre con criterio y comunicación clara.'}
+]};
+
+LESSONS['2-4'] = {
+obj: 'Calcular el punto de equilibrio de tu negocio para saber cuántas unidades necesitas vender para cubrir todos tus costos.',
+body: `
+<h3>Qué es el punto de equilibrio</h3>
+<p>El punto de equilibrio es el nivel de ventas en el que tus ingresos igualan tus costos totales: no ganas ni pierdes. Por debajo de ese nivel, el negocio genera pérdida; por encima, empieza a generar ganancia. Conocerlo te da una meta mínima concreta, algo mucho más útil que la frase vaga “necesito vender más”.</p>
+
+<h3>La contribución por unidad</h3>
+<p>Cada vez que vendes una unidad, el dinero que recibes primero cubre el costo variable de esa unidad. Lo que sobra se llama <strong>margen de contribución</strong>, y es lo que “aporta” cada venta para pagar los costos fijos y, luego, generar ganancia.</p>
+<p><strong>Margen de contribución por unidad = precio de venta − costo variable por unidad.</strong></p>
+<p>Por ejemplo, si vendes a 50.000 y el costo variable es 30.000, cada unidad aporta 20.000 para cubrir los costos fijos.</p>
+
+<h3>La fórmula</h3>
+<p><strong>Punto de equilibrio en unidades = costos fijos ÷ margen de contribución por unidad.</strong></p>
+<p>Como las unidades deben ser enteras, se redondea hacia arriba. Para saber cuánto necesitas vender en dinero, multiplica las unidades por el precio. Puedes calcularlo con la herramienta “Calculadora de punto de equilibrio” de este sitio.</p>
+
+<h3>Cómo interpretarlo y usarlo</h3>
+<ul>
+<li><strong>Si el punto de equilibrio es mayor que lo que realmente vendes,</strong> tienes tres palancas: subir el precio, bajar el costo variable o reducir los costos fijos. Cualquiera de ellas reduce el nivel de ventas que necesitas.</li>
+<li><strong>Si ya vendes por encima,</strong> la diferencia entre tus ventas y el punto de equilibrio es tu “margen de seguridad”. Cuanto mayor, más tolerancia tienes a los meses flojos.</li>
+<li><strong>Si quieres una ganancia concreta,</strong> súmala a los costos fijos: unidades = (costos fijos + ganancia deseada) ÷ margen de contribución.</li>
+</ul>
+
+<h3>Límites del modelo</h3>
+<p>El punto de equilibrio es una simplificación. Supone que el precio y el costo variable son constantes, algo que puede cambiar con descuentos, aumentos de proveedores o compras por volumen. Si vendes varios productos con márgenes distintos, calcula con un margen promedio ponderado o analiza cada línea por separado. Y siempre hazlo con costos fijos realistas, incluyendo tu sueldo.</p>
+<p>Úsalo como una brújula, no como una garantía: te muestra la dirección y el orden de magnitud, no el resultado exacto del mes.</p>
+
+<h3>Cómo revisarlo con regularidad</h3>
+<p>Recalcula tu punto de equilibrio cada vez que cambie algo importante: un aumento de arriendo, un nuevo proveedor, un ajuste de precio o la contratación de ayuda. Anota el resultado en tu hoja de registros junto a la fecha. Con el tiempo verás cómo evoluciona tu estructura de costos y si tus decisiones te acercan o te alejan de una operación cómoda. También puedes expresarlo por día o por semana dividiendo las unidades mensuales entre los días de operación; así la meta se vuelve concreta y fácil de seguir durante tu rutina semanal.</p>
+<p>Por último, ten presente que cubrir los costos no es el objetivo final. Es el piso desde el cual empieza la ganancia que podrás reinvertir, guardar en tu reserva o usar para mejorar tu sueldo.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Ricardo tiene una pequeña cafetería de barrio y quiere analizar su producto estrella: un almuerzo ejecutivo. Precio de venta: 16.000 pesos. Costo variable (ingredientes, empaque y gas): 9.000 pesos. Margen de contribución: 7.000 pesos por almuerzo. Sus costos fijos mensuales (arriendo, servicios, ayudante y su sueldo) suman 3.500.000 pesos.</p>
+<p>Punto de equilibrio: 3.500.000 ÷ 7.000 = 500 almuerzos al mes, es decir, 8.000.000 pesos en ventas. Como el local abre unos 25 días, necesita en promedio 20 almuerzos diarios solo para cubrir costos. Si hoy vende 17 por día, ya tiene una meta clara: subir el precio, reducir costos o aumentar el volumen.</p>`,
+pr: `Calcula el punto de equilibrio de tu producto o servicio principal usando la herramienta del sitio. Anota cuántas unidades por día o por semana necesitas y compáralas con lo que vendes hoy. Escribe una acción para acercarte a esa cifra.`,
+q: [
+{q:'¿Qué es el margen de contribución por unidad?', o:['Precio de venta menos costo variable por unidad','Costos fijos entre unidades','Ganancia total del mes'], a:0, e:'Es lo que aporta cada unidad vendida para cubrir los costos fijos y generar ganancia.'},
+{q:'Con costos fijos de 2.000.000, precio de 50.000 y costo variable de 30.000, ¿cuántas unidades necesitas para el equilibrio?', o:['40 unidades','100 unidades','67 unidades'], a:1, e:'El margen por unidad es 20.000. Entonces 2.000.000 ÷ 20.000 = 100 unidades.'},
+{q:'Si tu punto de equilibrio es mayor que tus ventas actuales, una de las palancas posibles es:', o:['Ignorar los costos fijos','Subir el precio, bajar el costo variable o reducir los costos fijos','Esperar a que mejore el mercado'], a:1, e:'Cualquiera de esas tres palancas reduce el nivel de ventas necesario para cubrir tus costos.'}
+]};
+
+
+/* ===================== CURSO 3 ===================== */
+LESSONS['3-1'] = {
+obj: 'Entender por qué un negocio puede tener ganancias y aun así quedarse sin dinero, y cómo distinguir lo que ganas de lo que tienes disponible.',
+body: `
+<h3>Dos preguntas distintas</h3>
+<p>“¿Mi negocio gana dinero?” y “¿tengo dinero para pagar lo que debo esta semana?” parecen la misma pregunta, pero no lo son. La primera se responde mirando la <strong>ganancia</strong>: ingresos menos costos y gastos de un periodo. La segunda se responde mirando el <strong>flujo de caja</strong>: el dinero que realmente entra y sale de tu cuenta, en las fechas en que ocurre.</p>
+
+<h3>Por qué difieren</h3>
+<p>La diferencia nace del tiempo. Las ventas y los cobros no siempre ocurren el mismo día, y lo mismo pasa con las compras y los pagos. Algunos ejemplos frecuentes:</p>
+<ul>
+<li><strong>Ventas a crédito.</strong> Entregas un trabajo en marzo, lo cuentas como venta, pero el cliente paga en mayo. Tienes ganancia en el papel, pero no dinero en la mano.</li>
+<li><strong>Compras de inventario.</strong> Compras mercancía por 5.000.000 hoy y la vendes durante tres meses. El dinero salió de golpe; la ganancia llega poco a poco.</li>
+<li><strong>Inversiones en equipos.</strong> Una máquina o un computador es una salida fuerte de caja, aunque su costo se “reparta” en varios años.</li>
+<li><strong>Pagos periódicos grandes.</strong> Obligaciones que se pagan una o dos veces al año pueden dejar la caja corta si no te preparaste.</li>
+<li><strong>Retiros personales.</strong> El dinero que te pagas no es un costo de producir, pero sí reduce la caja.</li>
+</ul>
+
+<h3>Las dos cuentas lado a lado</h3>
+<p>Imagina que cada mes llevas dos “marcadores”. El primero es la ganancia: ventas del mes menos costos del mes. El segundo es el saldo de caja: cuánto dinero había al inicio, más lo que realmente se cobró, menos lo que realmente se pagó. Si tu ganancia es positiva pero tu saldo de caja baja mes a mes, es una señal de alerta: estás vendiendo, pero cobrando tarde, comprando demasiado o retirando más de lo que genera el negocio.</p>
+<p>Lo contrario también ocurre: puedes tener la caja llena porque cobraste anticipos o pediste un crédito, mientras el negocio en realidad pierde. Un saldo alto no es sinónimo de buen negocio. Por eso conviene mirar ambos marcadores a la vez.</p>
+
+<h3>Cómo proteger tu caja</h3>
+<ol>
+<li><strong>Acorta los tiempos de cobro:</strong> pide anticipos, define fechas claras y haz seguimiento puntual.</li>
+<li><strong>Alarga con criterio los pagos:</strong> negocia plazos razonables con proveedores sin dañar la relación.</li>
+<li><strong>Compra por necesidad, no por impulso:</strong> el inventario parado es dinero inmovilizado.</li>
+<li><strong>Proyecta antes de decidir:</strong> antes de una compra grande, mira cómo quedaría tu caja en los próximos meses.</li>
+</ol>
+<p>En las siguientes lecciones aprenderás a proyectar tu flujo de caja, a manejar los meses de ingresos bajos y a construir un fondo de reserva.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Daniela hace cursos de fotografía para empresas pequeñas. En marzo factura 6.000.000 pesos y sus costos del mes son 2.500.000, es decir, una ganancia de 3.500.000. Pero sus clientes pagan a 45 días, así que en marzo solo cobra 1.500.000 de facturas anteriores y paga los 2.500.000 de costos. Su caja baja en 1.000.000 pesos, aunque el negocio “ganó” 3.500.000.</p>
+<p>En abril y mayo recibirá los pagos de marzo. Si no hubiera previsto este desfase, habría tenido que pedir prestado para pagar gastos pese a tener un negocio rentable. Ahora decide pedir un anticipo del 30 % a cada cliente nuevo para acortar la espera.</p>`,
+pr: `Revisa tus últimos tres meses y completa una tabla simple con dos columnas por mes: ganancia estimada (ventas − costos) y variación real de tu saldo de caja. Marca los meses donde ambas cifras fueron distintas y escribe la causa principal.`,
+q: [
+{q:'¿Qué mide el flujo de caja?', o:['El dinero que realmente entra y sale, en las fechas en que ocurre','Únicamente las ventas del mes','El valor total de los equipos'], a:0, e:'El flujo de caja se enfoca en el momento real de cobros y pagos, no solo en la ganancia contable.'},
+{q:'¿Cuál es un motivo común para que un negocio con ganancias se quede sin dinero?', o:['Cobrar tarde mientras debe pagar costos al momento','Tener más clientes','Llevar registros'], a:0, e:'Si cobras a 45 días pero pagas costos de inmediato, la caja se estresa aunque haya ganancia.'},
+{q:'Un saldo de caja alto significa necesariamente que el negocio es rentable.', o:['Sí, siempre','No, puede deberse a anticipos o créditos','Solo si es mayor a un millón'], a:1, e:'La caja puede estar alta por dinero que aún no es ganancia (anticipos, préstamos). Hay que mirar ambos indicadores.'}
+]};
+
+LESSONS['3-2'] = {
+obj: 'Aprender a construir un flujo de caja mensual sencillo que te muestre cuánto dinero tendrás en los próximos meses.',
+body: `
+<h3>Para qué sirve un flujo de caja</h3>
+<p>Un flujo de caja proyectado es una tabla que muestra, mes a mes, cuánto dinero esperas que entre, cuánto esperas que salga y cuál será tu saldo al final de cada periodo. No es una adivinanza: es una forma ordenada de anticipar problemas y oportunidades. Si ves con tres meses de antelación que tu caja quedará corta, tienes tiempo de reaccionar; si lo descubres el día del pago, solo te quedan malas opciones.</p>
+
+<h3>La estructura básica</h3>
+<p>Usa una hoja de cálculo con una columna por mes y estas filas:</p>
+<ol>
+<li><strong>Saldo inicial:</strong> el dinero disponible al comenzar el mes. El primer mes lo tomas de tu cuenta real; los siguientes, del saldo final del mes anterior.</li>
+<li><strong>Entradas:</strong> el dinero que esperas cobrar ese mes, con las fechas reales de cobro, no las de venta.</li>
+<li><strong>Salidas:</strong> todos los pagos del mes: costos variables, costos fijos, pagos a proveedores, obligaciones, tu sueldo y compras planeadas.</li>
+<li><strong>Flujo neto:</strong> entradas menos salidas.</li>
+<li><strong>Saldo final:</strong> saldo inicial más flujo neto. Será el saldo inicial del mes siguiente.</li>
+</ol>
+
+<h3>Cómo estimar las entradas</h3>
+<p>Parte de tus datos reales: el promedio de ventas de los últimos meses, los pedidos ya confirmados y los contratos recurrentes. Si cobras con retraso, ubica cada ingreso en el mes en que realmente lo recibirás. Sé conservador: es mejor sorprenderse con un ingreso mayor que construir un plan sobre ventas que quizá no lleguen. Una práctica sana es preparar un escenario prudente con ingresos menores al promedio.</p>
+
+<h3>Cómo estimar las salidas</h3>
+<p>Empieza por los gastos que sabes que llegarán: arriendo, servicios, cuotas, suscripciones, sueldos. Luego agrega los costos variables ligados a tus ventas esperadas. Por último, incluye los pagos que no ocurren todos los meses: renovaciones, obligaciones periódicas, mantenimiento de equipos, compra de inventario por temporada. Estos pagos “escondidos” suelen ser la causa de las sorpresas desagradables.</p>
+
+<h3>Cómo leerlo</h3>
+<p>Mira especialmente la fila del saldo final. Si en algún mes queda negativo, tienes una alerta: necesitarás más ingresos, menos gastos, pagos aplazados o una reserva para cubrir el hueco. También observa la tendencia: si el saldo desciende mes a mes aunque nunca llegue a negativo, el negocio está consumiendo caja y conviene revisar precios y costos.</p>
+<p>Actualiza tu flujo cada mes: reemplaza las estimaciones por datos reales y mueve el horizonte un mes más adelante, de modo que siempre veas unos seis meses por delante. Puedes practicar con la herramienta “Flujo de caja de 6 meses” de este sitio y con la plantilla descargable “Flujo de caja mensual”.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Esteban tiene un servicio de mantenimiento de computadores para pequeñas oficinas. Comienza el trimestre con 1.200.000 pesos en caja. Espera cobrar 4.000.000 en el mes 1, 3.500.000 en el mes 2 y 3.000.000 en el mes 3. Sus salidas esperadas son 3.600.000, 3.800.000 y 3.400.000 respectivamente, incluyendo una renovación de licencias de 500.000 en el mes 2.</p>
+<p>Mes 1: flujo neto +400.000, saldo final 1.600.000. Mes 2: flujo neto −300.000, saldo final 1.300.000. Mes 3: flujo neto −400.000, saldo final 900.000. Aunque nunca llega a negativo, ve que la caja baja cada mes. Decide cobrar la renovación de licencias a sus clientes con anticipación y revisar sus tarifas de visitas.</p>`,
+pr: `Construye un flujo de caja de los próximos tres meses con las cinco filas de la estructura básica. Usa la plantilla “Flujo de caja mensual” de la sección Plantillas o la herramienta del sitio y escribe qué mes es el más ajustado.`,
+q: [
+{q:'¿Cómo se calcula el saldo final de un mes?', o:['Entradas menos salidas','Saldo inicial más entradas menos salidas','Solo el saldo inicial'], a:1, e:'El saldo final es el saldo inicial más el flujo neto (entradas − salidas). Pasa a ser el saldo inicial del mes siguiente.'},
+{q:'¿En qué mes debes ubicar un ingreso en tu flujo de caja?', o:['Cuando haces la venta','En el mes en que realmente esperas cobrarlo','Siempre en el primer mes'], a:1, e:'El flujo de caja se basa en el momento real del cobro, no de la venta.'},
+{q:'¿Qué conviene hacer al estimar tus ingresos futuros?', o:['Ser conservador y tener un escenario prudente','Usar siempre el mejor mes','Ignorar los pedidos confirmados'], a:0, e:'Planear con cifras prudentes evita sorpresas negativas; si llegan más ingresos, será una buena noticia.'}
+]};
+
+LESSONS['3-3'] = {
+obj: 'Preparar estrategias prácticas para atravesar meses de ingresos bajos sin recurrir a decisiones precipitadas.',
+body: `
+<h3>Los meses bajos son normales</h3>
+<p>Casi todos los negocios tienen temporadas flojas: vacaciones, comienzo de año, clientes que posponen compras o simples variaciones del mercado. Los freelancers y emprendedores lo sienten con más fuerza porque sus ingresos no son fijos. La diferencia entre un mes flojo manejable y uno angustiante suele ser la preparación, no la suerte.</p>
+
+<h3>Antes del mes flojo: anticipar</h3>
+<ul>
+<li><strong>Conoce tu estacionalidad.</strong> Revisa tus registros de los últimos doce meses. ¿Cuáles fueron tus meses más bajos? Si tu negocio es nuevo, pregunta a colegas del sector.</li>
+<li><strong>Conoce tu costo mínimo.</strong> Calcula cuánto necesitas cada mes para operar y vivir de forma austera. Esa cifra es tu “nivel de supervivencia”.</li>
+<li><strong>Diversifica poco a poco.</strong> Depender de un solo cliente o producto aumenta la vulnerabilidad. No se trata de abarcarlo todo, sino de no tener todos los ingresos en un solo lugar.</li>
+<li><strong>Construye una reserva.</strong> Es la herramienta principal; la lección siguiente se dedica a ella.</li>
+</ul>
+
+<h3>Durante el mes flojo: actuar con calma</h3>
+<p><strong>1. Mira los números reales.</strong> Antes de asustarte, actualiza tu flujo de caja con los datos del mes. Saber cuánto tienes y cuánto necesitas hasta fin de mes cambia la ansiedad por un plan.</p>
+<p><strong>2. Prioriza los pagos.</strong> Ordena tus obligaciones por importancia: primero las que afectan tu capacidad de operar y vivir (vivienda, alimentación, servicios esenciales, obligaciones legales), luego las demás. Si no puedes pagar algo a tiempo, comunícate antes con el acreedor; negociar con anticipación suele dar más opciones que callar.</p>
+<p><strong>3. Recorta lo no esencial.</strong> Revisa suscripciones, compras aplazables y gastos de comodidad. Evita recortar lo que sostiene tus ventas, como el mantenimiento de tu herramienta de trabajo principal.</p>
+<p><strong>4. Activa ingresos con lo que ya tienes.</strong> Contacta a clientes anteriores, ofrece un servicio puntual de menor precio, revisa cotizaciones que quedaron sin respuesta y reactiva relaciones. Es más sencillo vender a quien ya te conoce.</p>
+<p><strong>5. Ajusta tu sueldo con una regla.</strong> Si debes reducirlo temporalmente, hazlo de forma consciente y anótalo como un monto pendiente para recuperarlo en meses mejores.</p>
+
+<h3>Después del mes flojo: aprender</h3>
+<p>Cuando pase la racha baja, revisa qué la causó y qué funcionó. ¿Faltó pipeline de clientes? ¿Hubo un gasto inesperado? ¿Tu reserva alcanzó? Anota tres aprendizajes y una acción para el próximo mes. Evita las decisiones drásticas tomadas en pleno estrés, como endeudarte a altas tasas o bajar los precios a un punto en que trabajar deje de tener sentido.</p>
+
+<h3>Cuida tu energía además de tu caja</h3>
+<p>Los meses bajos también desgastan emocionalmente. Es normal sentir inquietud, pero conviene separar la preocupación de la acción: dedica un momento fijo del día a revisar tus números y a avanzar en una tarea comercial, y el resto del tiempo úsalo en cosas que sí puedes controlar, como mejorar tu portafolio, aprender una habilidad o ordenar tus documentos. Hablar con otros emprendedores de tu sector ayuda a comparar experiencias y a darte cuenta de que una temporada floja no define el valor de tu trabajo.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Tomás da talleres de cocina para grupos. En diciembre y enero sus ingresos bajan a la mitad. Al revisar su registro anual, ya sabe que enero es su mes más bajo. Calcula su nivel de supervivencia: 2.800.000 pesos al mes entre sueldo austero y costos fijos. En enero espera ingresar solo 2.000.000.</p>
+<p>Gracias a su reserva cubre el faltante de 800.000. Además, contacta a 12 clientes anteriores y ofrece un taller corporativo de media jornada; cierra dos. Al terminar el mes anota que debe reservar un monto mayor durante octubre y noviembre para enero siguiente.</p>`,
+pr: `Con tus registros de los últimos 12 meses (o tus mejores estimaciones), identifica tus dos meses más bajos y calcula tu “nivel de supervivencia” mensual. Escribe tres acciones concretas que tomarías si el próximo mes ingresara 30 % menos.`,
+q: [
+{q:'¿Qué es tu “nivel de supervivencia” mensual?', o:['El máximo que puedes gastar','El mínimo que necesitas cada mes para operar y vivir de forma austera','El promedio de ventas del año'], a:1, e:'Conocer ese mínimo te permite dimensionar la reserva y saber qué tan grave es un mes flojo.'},
+{q:'Si no puedes pagar a tiempo una obligación, lo más recomendable es:', o:['Callar y esperar','Comunicarte con el acreedor antes de la fecha para buscar una solución','Pedir un préstamo a cualquier costo'], a:1, e:'Hablar con anticipación suele abrir más opciones de acuerdo que desaparecer.'},
+{q:'¿Cuál de estas es una decisión poco prudente en plena angustia?', o:['Actualizar tu flujo de caja','Contactar a clientes anteriores','Endeudarte a tasas muy altas o bajar tus precios por debajo de lo sostenible'], a:2, e:'Las decisiones drásticas tomadas con estrés pueden empeorar la situación a mediano plazo.'}
+]};
+
+LESSONS['3-4'] = {
+obj: 'Diseñar un fondo de reserva para tu negocio: cuánto apartar, cómo construirlo gradualmente y cuándo usarlo.',
+body: `
+<h3>Qué es un fondo de reserva</h3>
+<p>El fondo de reserva es dinero del negocio que se aparta a propósito para cubrir meses de ingresos bajos, gastos inesperados o pagos grandes y previsibles. No es una inversión ni un ahorro con fines de lujo: es un amortiguador. Su función es evitar que un imprevisto te obligue a tomar decisiones apresuradas, como endeudarte, vender a pérdida o dejar de pagar obligaciones importantes.</p>
+
+<h3>Cuánto debería tener</h3>
+<p>Una referencia educativa muy usada es acumular entre tres y seis meses de gastos esenciales del negocio, incluyendo un sueldo austero para ti. Si tus ingresos son muy variables o dependes de pocos clientes, apunta al rango alto; si son estables, el rango bajo puede ser suficiente. Calcula tu meta con una cuenta simple:</p>
+<p><strong>Meta de reserva = gastos esenciales mensuales × número de meses objetivo.</strong></p>
+<p>No te desanimes si la cifra parece enorme. La reserva se construye por etapas. Una primera meta realista puede ser cubrir un mes; la siguiente, dos, y así sucesivamente. Cada etapa alcanzada reduce tu vulnerabilidad.</p>
+
+<h3>Cómo construirla</h3>
+<ol>
+<li><strong>Elige un porcentaje fijo de tus ingresos.</strong> Por ejemplo, entre 3 % y 10 % de cada cobro. Define el monto según tu realidad y aumenta cuando puedas.</li>
+<li><strong>Apártalo primero, no al final.</strong> Si esperas a ver “qué sobra”, casi nunca sobra. Transfiérelo apenas cobras.</li>
+<li><strong>Guárdalo en un lugar separado.</strong> Una cuenta distinta o un producto de ahorro que sea fácil de retirar en una emergencia, pero que no esté al alcance del gasto diario.</li>
+<li><strong>Usa los meses buenos.</strong> Cuando ingresen más de lo habitual, destina una parte mayor a la reserva.</li>
+<li><strong>Automatiza si es posible.</strong> Programar una transferencia recurrente quita la decisión del día a día.</li>
+</ol>
+<p>Cuida que el producto donde guardes la reserva sea seguro y claro. Este sitio no recomienda productos ni entidades financieras; si tienes dudas sobre dónde guardar tu dinero, consulta con un profesional certificado.</p>
+
+<h3>Cuándo usarla (y cuándo no)</h3>
+<p>Define reglas por escrito antes de necesitarla. Usos razonables: cubrir un mes de ingresos por debajo de tu nivel de supervivencia, una reparación imprevista que afecta tu operación o un pago obligatorio grande que no estaba previsto. Usos que no son para la reserva: una oportunidad de compra, un gasto de comodidad o cubrir un retiro personal que excede el sueldo acordado.</p>
+<p>Si usas la reserva, repónla como prioridad en los meses siguientes. Piensa en ella como un préstamo que le haces a tu futuro negocio, no como dinero disponible.</p>
+
+<h3>Revisa tu reserva con el tiempo</h3>
+<p>Cada seis meses revisa si la meta sigue siendo adecuada. Si tus costos aumentaron, necesitarás una reserva mayor; si redujiste gastos o diversificaste tus clientes, quizá necesites menos meses de cobertura. Anota en tu registro el saldo de la reserva al cierre de cada mes, para ver el avance. Verlo crecer es una motivación concreta y te recuerda por qué conviene apartar dinero incluso en periodos de mucho trabajo.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Valentina es desarrolladora web independiente. Sus gastos esenciales mensuales (sueldo austero, internet, herramientas y contabilidad) son 2.500.000 pesos. Como depende de pocos clientes, fija como meta cuatro meses: 10.000.000 pesos. Comienza apartando 5 % de cada cobro y, cuando cierra proyectos grandes, aparta 15 %.</p>
+<p>En seis meses acumula 2.800.000, algo más que un mes de gastos esenciales. Un cliente importante cancela un contrato y un mes sus ingresos caen a 1.500.000. Usa 1.000.000 de la reserva para cubrir la diferencia y, en los meses siguientes, vuelve a aportar con prioridad hasta reponerla.</p>`,
+pr: `Calcula tus gastos esenciales mensuales y define una primera meta de reserva equivalente a un mes. Elige el porcentaje que apartarás de cada cobro y escribe por escrito tres situaciones en las que usarías ese dinero.`,
+q: [
+{q:'¿Cuál es el propósito principal del fondo de reserva?', o:['Invertir en oportunidades arriesgadas','Amortiguar meses bajos e imprevistos sin tomar decisiones apresuradas','Pagar gastos de lujo'], a:1, e:'Es un amortiguador para mantener la estabilidad del negocio cuando algo no sale como se planeó.'},
+{q:'¿Cómo se calcula la meta de reserva?', o:['Gastos esenciales mensuales × meses objetivo','Ventas del año ÷ 12','Ganancia del último mes × 2'], a:0, e:'Multiplicas tus gastos esenciales por la cantidad de meses de cobertura que quieras tener.'},
+{q:'¿Cuál es un buen hábito para construir la reserva?', o:['Apartar al final lo que sobre','Apartar un porcentaje apenas cobras y guardarlo aparte','Mantenerlo mezclado con la caja diaria'], a:1, e:'Apartar primero y guardarlo en un lugar separado reduce la tentación de gastarlo.'}
+]};
+
+
+/* ===================== CURSO 4 ===================== */
+LESSONS['4-1'] = {
+obj: 'Comprender los conceptos básicos de la facturación: qué es una factura, qué información suele contener y por qué es importante emitirla y conservarla con orden.',
+body: `
+<h3>Qué es una factura</h3>
+<p>Una factura es el documento que deja constancia de que vendiste un producto o prestaste un servicio, a quién, por qué valor y en qué fecha. Para quien compra, es el soporte de su gasto; para quien vende, es el respaldo de su ingreso. Más allá de la formalidad, facturar bien te ayuda a ordenar tus ventas, a cobrar con claridad y a evitar discusiones sobre lo acordado.</p>
+<p>Las reglas concretas sobre quién debe facturar, cómo y con qué formato dependen de la normativa de cada país y de la situación de cada persona o empresa. En Colombia, esas reglas las define la autoridad tributaria (la DIAN) y pueden cambiar con el tiempo, por lo que este contenido es solo una introducción general. Para saber qué te corresponde, consulta a un contador y la información oficial de la DIAN.</p>
+
+<h3>Información que suele contener</h3>
+<ul>
+<li><strong>Datos de quien vende:</strong> nombre o razón social, identificación y datos de contacto.</li>
+<li><strong>Datos de quien compra:</strong> nombre o razón social y su identificación.</li>
+<li><strong>Número consecutivo y fecha:</strong> permiten ordenar y ubicar cada documento sin saltos ni duplicados.</li>
+<li><strong>Descripción clara de lo vendido:</strong> producto o servicio, cantidad y valor unitario.</li>
+<li><strong>Impuestos que correspondan:</strong> si aplican, discriminados según las reglas vigentes.</li>
+<li><strong>Total a pagar y forma de pago:</strong> contado o a crédito, con fecha límite si hay plazo.</li>
+</ul>
+
+<h3>Factura, cotización y cuenta de cobro</h3>
+<p>Es común confundir documentos que cumplen funciones distintas. La <strong>cotización</strong> es una propuesta de precio antes de la venta; no es un cobro. La <strong>cuenta de cobro</strong> es una solicitud de pago que usan algunas personas en ciertas situaciones. La <strong>factura</strong> es el documento de la venta. Cuál debes usar depende de tu condición ante la autoridad tributaria: no lo decidas por costumbre, confírmalo con un profesional.</p>
+
+<h3>Buenas prácticas, sin importar el tamaño de tu negocio</h3>
+<ol>
+<li><strong>Emite los documentos en el momento de la venta,</strong> no semanas después. Reconstruir de memoria es la fuente más común de errores.</li>
+<li><strong>Escribe condiciones claras:</strong> plazo de pago, medios aceptados y qué pasa si hay retraso.</li>
+<li><strong>Lleva un consecutivo ordenado.</strong> Evita saltos y duplicados; si anulas un documento, deja constancia del motivo.</li>
+<li><strong>Verifica los datos del cliente</strong> antes de emitir, para evitar correcciones posteriores.</li>
+<li><strong>Conserva copia</strong> de todo lo que emites y recibes, en formato digital y con respaldo.</li>
+<li><strong>Haz seguimiento de cobros.</strong> Anota la fecha de vencimiento y programa un recordatorio.</li>
+</ol>
+
+<h3>Facturar y planear el flujo de caja</h3>
+<p>Una factura emitida no es dinero en tu cuenta. Registra en tu hoja las facturas por cobrar con su fecha de vencimiento y revísalas en tu rutina semanal. Mientras más claras sean las condiciones de pago, menos retrasos tendrás. Si un cliente se atrasa con frecuencia, valora pedir anticipos o acortar los plazos.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Natalia ofrece servicios de organización de eventos pequeños. Para cada encargo envía una cotización con el detalle de lo que incluye. Cuando el cliente la acepta, pacta un anticipo del 40 % y el saldo contra entrega. Una vez realizado el evento, emite el documento de venta con numeración consecutiva, la descripción de cada servicio, el valor total, el anticipo recibido y el saldo con su fecha límite.</p>
+<p>En su hoja de registro anota: cliente, número de documento, valor, fecha de emisión y fecha de vencimiento. Cada viernes revisa qué documentos vencen en los siguientes 15 días y programa recordatorios amables. Así reduce los atrasos y mantiene sus cuentas por cobrar bajo control.</p>`,
+pr: `Crea una lista de verificación de datos que debe tener cada documento de venta de tu negocio y una hoja de “cuentas por cobrar” con cliente, número, valor, fecha de emisión y fecha de vencimiento. Pregúntale a un contador qué documento corresponde a tu situación.`,
+q: [
+{q:'¿Cuál es la diferencia entre cotización y factura?', o:['La cotización es una propuesta de precio previa; la factura documenta la venta','Son exactamente lo mismo','La factura se emite antes de acordar el precio'], a:0, e:'La cotización propone un precio antes de la venta; la factura deja constancia de que la venta se realizó.'},
+{q:'¿Quién define qué documento debes emitir según tu situación?', o:['Lo decide cada cliente','La normativa y la autoridad tributaria; conviene confirmarlo con un contador','Se elige según la costumbre del sector'], a:1, e:'Las reglas dependen de la normativa y de tu condición; lo prudente es consultar a un profesional y a la autoridad oficial.'},
+{q:'¿Qué buena práctica ayuda a reducir los retrasos de pago?', o:['Dejar las condiciones de pago sin definir','Escribir plazos claros y hacer seguimiento de los vencimientos','Emitir los documentos semanas después'], a:1, e:'Las condiciones claras y el seguimiento puntual disminuyen los atrasos y mejoran tu flujo de caja.'}
+]};
+
+LESSONS['4-2'] = {
+obj: 'Conocer, a nivel general, los conceptos tributarios que suelen aparecer al emprender en Colombia y entender por qué siempre debes consultar a un contador y a la autoridad oficial.',
+body: `
+<h3>Antes de empezar: alcance de esta lección</h3>
+<p>Esta lección es <strong>solo informativa y de carácter general</strong>. No es asesoría tributaria, no reemplaza el criterio de un contador y no indica qué impuestos debes pagar tú en particular. Las normas cambian, tienen excepciones y su aplicación depende de tu actividad, tus ingresos, tu forma de operar y otras circunstancias. Para tomar decisiones o cumplir obligaciones, consulta a un contador público y a la información oficial de la autoridad tributaria de Colombia, la DIAN (dian.gov.co).</p>
+
+<h3>Por qué importa conocer lo básico</h3>
+<p>Los impuestos afectan tus precios, tu flujo de caja y tu planeación. Muchos emprendedores se sorprenden por pagos tributarios que no tenían previstos o descuidan obligaciones por desconocimiento. Entender los conceptos básicos te permite hacer mejores preguntas a tu contador y reservar dinero a tiempo.</p>
+
+<h3>Conceptos frecuentes</h3>
+<ul>
+<li><strong>RUT (Registro Único Tributario):</strong> es el registro que identifica a las personas y empresas ante la DIAN. Muchas actividades económicas requieren estar inscrito. Qué te corresponde depende de tu situación.</li>
+<li><strong>Impuesto de renta:</strong> grava, de forma general, los ingresos que generan las personas y sociedades, después de ciertas deducciones permitidas. Quién debe declararlo y cómo se calcula depende de varios factores definidos en la norma.</li>
+<li><strong>IVA (impuesto sobre las ventas):</strong> es un impuesto que se cobra sobre la venta de ciertos bienes y servicios. Algunos productos o servicios están excluidos o exentos, y no todas las personas son responsables de este impuesto.</li>
+<li><strong>Retención en la fuente:</strong> es un mecanismo de recaudo anticipado: en ciertos pagos, quien paga retiene una parte que luego se descuenta de las obligaciones de quien recibe el pago.</li>
+<li><strong>Impuesto de industria y comercio (ICA):</strong> es un impuesto municipal que grava actividades comerciales, industriales y de servicios. Se maneja con la secretaría de hacienda de cada municipio o distrito, por lo que las reglas varían según la ciudad.</li>
+<li><strong>Régimen simple de tributación:</strong> es un régimen opcional pensado para integrar varios impuestos en un solo esquema. No es obligatorio ni conveniente para todos; su elección requiere análisis profesional.</li>
+<li><strong>Factura electrónica:</strong> es la modalidad de facturación que exige la normativa a muchos contribuyentes. Los detalles dependen de tu condición.</li>
+</ul>
+
+<h3>Cómo integrar los impuestos a tu gestión</h3>
+<ol>
+<li><strong>Pregunta temprano.</strong> Una consulta inicial con un contador, aunque sea breve, puede evitar errores costosos. Pregunta qué obligaciones tienes, con qué fechas y qué información debes guardar.</li>
+<li><strong>Reserva dinero para obligaciones.</strong> Una práctica útil es separar un porcentaje de cada cobro en una subcuenta de “obligaciones”, definido junto con tu contador. Así no se confunde con tu ganancia.</li>
+<li><strong>Anota las fechas.</strong> Los calendarios tributarios los publica la autoridad oficial. Agenda recordatorios con anticipación.</li>
+<li><strong>Guarda los soportes.</strong> Tus facturas, comprobantes y registros son la base de cualquier declaración.</li>
+<li><strong>Verifica fuentes.</strong> Desconfía de consejos informales de redes sociales o conocidos. Confirma siempre en la fuente oficial o con un profesional.</li>
+</ol>
+
+<h3>Lo que esta lección no hace</h3>
+<p>No calcula tus impuestos, no define tu régimen y no indica si debes declarar. Tampoco sustituye una asesoría personalizada. Su propósito es darte vocabulario y una visión general para que llegues mejor preparado a hablar con quien sí puede asesorarte.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas y no representan tarifas ni obligaciones reales.</em></p>
+<p>Héctor está por empezar a vender productos de aseo por catálogo. Antes de lanzarse, agenda una cita con un contador y lleva tres preguntas escritas: ¿qué inscripciones necesito?, ¿qué documentos debo emitir y con qué frecuencia?, ¿qué fechas debo anotar en mi calendario? Sale de la reunión con una lista clara de obligaciones y un porcentaje sugerido para apartar de cada cobro.</p>
+<p>Abre una cuenta separada llamada “obligaciones” y programa una transferencia cada vez que cobra. Cuando llega una fecha de pago, el dinero ya está apartado y no afecta su sueldo ni su capital de trabajo. No improvisa cifras por su cuenta: usa las que le indicó su contador y revisa la información oficial de la DIAN.</p>`,
+pr: `Prepara una lista de cinco preguntas para tu primera consulta con un contador (por ejemplo, qué inscripciones, documentos y fechas aplican a tu caso) y visita el sitio oficial de la DIAN para ubicar el calendario tributario vigente. Anota en tu calendario la fecha de la consulta.`,
+q: [
+{q:'¿Cuál es el alcance de esta lección sobre impuestos?', o:['Es asesoría personalizada que define tus obligaciones','Es informativa y general; no reemplaza a un contador ni a la autoridad oficial','Calcula exactamente los impuestos de tu negocio'], a:1, e:'La lección solo da conceptos generales. Para tu caso concreto debes consultar a un contador y a la DIAN.'},
+{q:'¿Quién publica el calendario tributario oficial en Colombia?', o:['Tus clientes','La DIAN','Las redes sociales'], a:1, e:'Los calendarios oficiales los publica la autoridad tributaria; verifícalos siempre en su sitio.'},
+{q:'¿Qué práctica ayuda a no confundir el dinero de las obligaciones con tu ganancia?', o:['Gastarlo y luego reponerlo','Separar un porcentaje de cada cobro en una subcuenta de obligaciones, definido con tu contador','No pensar en ello hasta la fecha de pago'], a:1, e:'Apartar dinero con anticipación evita sorpresas y mantiene clara tu ganancia real.'}
+]};
+
+LESSONS['4-3'] = {
+obj: 'Organizar tus comprobantes y documentos del negocio con un sistema simple para encontrarlos rápido y tener respaldo cuando los necesites.',
+body: `
+<h3>Por qué el orden documental importa</h3>
+<p>Los comprobantes son la memoria de tu negocio: facturas de compra y venta, recibos, comprobantes de transferencia, contratos, cotizaciones aceptadas, extractos y correos con acuerdos importantes. Cuando están ordenados, resolver una duda de un cliente, preparar información para tu contador o revisar un gasto toma minutos. Cuando están dispersos, puede tomar días y a veces es imposible.</p>
+
+<h3>Un sistema sencillo en tres niveles</h3>
+<p><strong>Nivel 1: una bandeja de entrada.</strong> Un lugar único donde llegan todos los documentos nuevos: una carpeta física, una carpeta digital o ambas. Todo lo que recibes va allí primero, sin pensar todavía dónde archivarlo.</p>
+<p><strong>Nivel 2: clasificación semanal.</strong> Durante tu revisión financiera semanal, saca los documentos de la bandeja y llévalos a su carpeta definitiva. Esto toma pocos minutos si lo haces cada semana y mucho más si lo acumulas.</p>
+<p><strong>Nivel 3: archivo ordenado.</strong> Una estructura de carpetas clara. Una propuesta práctica es organizar por año, luego por mes y, dentro de cada mes, por tipo: ventas, compras y gastos, bancos, contratos y otros.</p>
+
+<h3>Cómo nombrar los archivos digitales</h3>
+<p>Usa un formato constante que te permita buscar rápido. Por ejemplo: <strong>AAAA-MM-DD_tipo_tercero_valor</strong>, como 2026-03-15_compra_proveedorX_250000. Incluir la fecha al inicio permite ordenar de forma cronológica, y el tipo y el tercero ayudan a filtrar. Evita nombres como “scan1” o “documento final”.</p>
+
+<h3>Digitalizar y respaldar</h3>
+<ol>
+<li><strong>Fotografía o escanea</strong> los papeles que recibas. Revisa que sean legibles: algunos comprobantes se borran con el tiempo.</li>
+<li><strong>Guarda en dos lugares.</strong> Por ejemplo, tu equipo y un servicio de almacenamiento en la nube de tu confianza, o una unidad externa. La regla práctica es no tener una sola copia de lo importante.</li>
+<li><strong>Protege el acceso.</strong> Usa contraseñas robustas, verificación en dos pasos cuando exista y no compartas carpetas con información sensible de forma abierta.</li>
+<li><strong>Verifica periódicamente</strong> que puedes abrir tus respaldos.</li>
+</ol>
+
+<h3>Cuánto tiempo conservarlos</h3>
+<p>Los plazos de conservación dependen de la normativa y del tipo de documento. En general, es habitual que las obligaciones tributarias y comerciales exijan conservar soportes durante varios años. No te guíes por rumores: pregunta a tu contador cuánto tiempo debes guardar cada tipo de documento y confirma en la información oficial. Si tienes dudas, es preferible conservar más que menos.</p>
+
+<h3>Una nota sobre datos personales</h3>
+<p>Si tus archivos incluyen datos personales de clientes, trátalos con cuidado: guárdalos solo si los necesitas, restringe el acceso y evita enviarlos por medios inseguros. Es parte del respeto por tus clientes y de las normas de protección de datos.</p>
+
+<h3>Cómo mantener el sistema vivo</h3>
+<p>Un sistema documental solo funciona si es fácil de usar. Si te cuesta mantenerlo, simplifícalo: menos carpetas, nombres más cortos, una sola bandeja. Haz una revisión de diez minutos al cierre de cada mes para confirmar que todo está en su lugar y que los respaldos se hicieron. Al finalizar el año, crea una carpeta de cierre con un resumen de ingresos y gastos y las copias más importantes; te ahorrará tiempo cuando necesites información del año anterior.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Iván tiene una tienda en línea de accesorios para celulares. Crea una carpeta llamada “2026” con subcarpetas por mes, y dentro de cada mes cuatro carpetas: Ventas, Compras, Bancos y Contratos. Todo lo que le llega por correo o por WhatsApp lo guarda primero en “Bandeja”, y cada viernes lo clasifica durante su revisión semanal.</p>
+<p>Nombra sus archivos como “2026-05-12_compra_proveedor-fundas_480000”. Una vez al mes copia la carpeta del año a una unidad externa. Cuando su contador le pide información de abril, entrega todo ordenado en menos de diez minutos, en lugar de buscar durante varias horas entre chats y papeles sueltos.</p>`,
+pr: `Crea hoy la estructura de carpetas para este año (meses y subcarpetas por tipo), define el formato para nombrar tus archivos y clasifica los documentos de las últimas dos semanas. Elige dónde guardarás tu segundo respaldo.`,
+q: [
+{q:'¿Cuál es el propósito de la “bandeja de entrada” documental?', o:['Archivar definitivamente cada documento','Recibir todo documento nuevo en un solo lugar antes de clasificarlo','Eliminar los documentos antiguos'], a:1, e:'La bandeja concentra lo nuevo para clasificarlo después, durante tu revisión semanal.'},
+{q:'¿Por qué conviene tener dos copias de tus documentos importantes?', o:['Para ocupar más espacio','Para no depender de una sola copia si algo se pierde o se daña','Porque lo exige cualquier cliente'], a:1, e:'Un respaldo en otro lugar protege tu información ante pérdidas, daños o errores.'},
+{q:'¿Cómo debes definir cuánto tiempo conservar cada tipo de documento?', o:['Según lo que cuenten conocidos','Consultando a un contador y la información oficial','Botando todo después de un año'], a:1, e:'Los plazos dependen de la normativa; confirma con un profesional y en fuentes oficiales.'}
+]};
+
+LESSONS['4-4'] = {
+obj: 'Reconocer los errores financieros más frecuentes al emprender y aplicar acciones sencillas para evitarlos.',
+body: `
+<h3>Aprender de los errores de otros</h3>
+<p>Casi todos los problemas financieros de un negocio nuevo se repiten: aparecen en tiendas, estudios, talleres y servicios por igual. La buena noticia es que son reconocibles y, en su mayoría, se previenen con hábitos simples. Esta lección resume los errores más comunes y qué hacer en cada caso, conectando con lo aprendido en los cursos anteriores.</p>
+
+<h3>Error 1: mezclar el dinero personal y el del negocio</h3>
+<p>Ya lo vimos en el primer curso. Es el error base de muchos otros. <strong>Cómo evitarlo:</strong> un lugar exclusivo para el dinero del negocio, un sueldo definido y una regla de retiro.</p>
+
+<h3>Error 2: no conocer los costos reales</h3>
+<p>Fijar precios por intuición o copiando a otros lleva a vender sin ganancia. <strong>Cómo evitarlo:</strong> clasifica tus costos en fijos y variables, calcula tu costo total por unidad y usa los métodos de precio del curso 2.</p>
+
+<h3>Error 3: confundir ventas con ganancia y con caja</h3>
+<p>Vender mucho no equivale a ganar mucho, ni a tener dinero disponible. <strong>Cómo evitarlo:</strong> mira siempre tres indicadores: ventas, ganancia y saldo de caja, y proyecta tu flujo de caja.</p>
+
+<h3>Error 4: no llevar registros</h3>
+<p>Sin números, las decisiones se basan en sensaciones. <strong>Cómo evitarlo:</strong> libro de movimientos, categorías simples y una rutina semanal de 30 minutos.</p>
+
+<h3>Error 5: invertir demasiado pronto o sin plan</h3>
+<p>Comprar equipos, inventario o un local grande antes de validar la demanda inmoviliza el dinero. <strong>Cómo evitarlo:</strong> empieza con lo necesario, valida con clientes reales y crece por etapas, revisando cómo cambiaría tu flujo de caja con cada decisión.</p>
+
+<h3>Error 6: depender de un solo cliente o canal</h3>
+<p>Si el 80 % de tus ingresos viene de una sola fuente, su pérdida pone en riesgo tu negocio. <strong>Cómo evitarlo:</strong> amplía gradualmente tu base de clientes y canales, sin descuidar a los actuales.</p>
+
+<h3>Error 7: no tener reserva</h3>
+<p>Un imprevisto sin colchón obliga a endeudarse o a frenar la operación. <strong>Cómo evitarlo:</strong> aparta un porcentaje de cada cobro y construye tu reserva por etapas.</p>
+
+<h3>Error 8: endeudarse sin calcular</h3>
+<p>Una deuda no es buena ni mala por sí sola: depende de su costo, su plazo y si el negocio puede pagarla incluso en meses flojos. <strong>Cómo evitarlo:</strong> antes de aceptar una deuda, proyecta tu flujo de caja con las cuotas y verifica el costo total. Si tienes dudas, consulta a un profesional certificado. Esta plataforma no ofrece ni recomienda productos financieros.</p>
+
+<h3>Error 9: descuidar las obligaciones y los documentos</h3>
+<p>Dejar para después la facturación, los impuestos o los soportes genera costos y estrés mayores. <strong>Cómo evitarlo:</strong> calendario de obligaciones, archivo ordenado y asesoría de un contador.</p>
+
+<h3>Error 10: cobrar por miedo, no por valor</h3>
+<p>Bajar precios por temor a perder clientes erosiona tu margen. <strong>Cómo evitarlo:</strong> basa tus precios en costos y valor, no en el miedo; comunica con claridad lo que ofreces.</p>
+
+<h3>Tu plan de prevención</h3>
+<p>No intentes corregir todo a la vez. Elige los dos errores que más te describen hoy y define una acción concreta para cada uno durante este mes. Revisa en tu rutina semanal si avanzas. Las finanzas del negocio mejoran por acumulación de buenos hábitos, no por una gran decisión.</p>
+`,
+ex: `<p><em>Ejemplo ilustrativo con un negocio ficticio; las cifras son inventadas.</em></p>
+<p>Carolina abrió una tienda de plantas. En su primer año reconoce tres errores en sí misma: mezcla su dinero con el del negocio, compró inventario en exceso y fija precios por intuición. Decide priorizar dos acciones durante tres meses. Primera: abrir una cuenta exclusiva del negocio y asignarse un sueldo de 1.800.000 pesos mensuales. Segunda: calcular el costo total de sus 10 productos más vendidos y ajustar los precios de los que dejaban poco margen.</p>
+<p>Cada viernes revisa su avance durante su rutina de 30 minutos. En tres meses sabe cuánto gana su negocio, ha reducido su inventario parado y ya cuenta con un primer mes de reserva. No resolvió todo, pero dejó de improvisar.</p>`,
+pr: `Marca en una lista los diez errores de esta lección que reconoces en tu negocio. Elige los dos más importantes, define una acción concreta para cada uno con fecha y anótalos en tu calendario. Revisa tu avance en tu rutina semanal.`,
+q: [
+{q:'¿Qué conviene hacer al detectar varios errores en tu gestión financiera?', o:['Intentar corregirlos todos a la vez en una semana','Elegir dos prioritarios y definir una acción concreta para cada uno','Esperar a que el negocio crezca'], a:1, e:'Los cambios sostenibles se logran por etapas. Dos acciones claras y con fecha son más efectivas que un cambio total sin seguimiento.'},
+{q:'¿Cuál es una forma sana de evaluar una deuda antes de aceptarla?', o:['Aceptarla si la aprobaron rápido','Proyectar tu flujo de caja con las cuotas y verificar el costo total','Pedir siempre el monto máximo'], a:1, e:'Una deuda debe poder pagarse incluso en meses flojos; proyectarla en tu flujo de caja lo muestra.'},
+{q:'Depender de un solo cliente para la mayor parte de tus ingresos es:', o:['Una ventaja segura','Un riesgo, porque perderlo afectaría gravemente al negocio','Algo irrelevante'], a:1, e:'Ampliar gradualmente tu base de clientes reduce la vulnerabilidad de tu negocio.'}
+]};
+
+
+/* ===================== DATOS DEL SITIO ===================== */
+const SITE = {name:'colfrings', domain:'colfrings.online', owner:'DIEGO ARMANDO CASTRO RIOS', email:'soporte@colfrings.online', addr:'Cra. 16 #86A-05, Chapinero, Bogotá, Cundinamarca, Colombia'};
+const DISC = SITE.name + ' es una plataforma de contenido exclusivamente educativo. No ofrece asesoría financiera, contable, tributaria ni legal, ni productos o servicios financieros. Consulta con un profesional certificado antes de tomar decisiones para tu negocio.';
+const ICONS = {
+ wallet:'<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h15a3 3 0 0 1 3 3v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l12-3v3"/><circle cx="16.5" cy="14" r="1.3"/></svg>',
+ tag:'<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13l-7 7-9-9V4h7z"/><circle cx="8" cy="8" r="1.5"/></svg>',
+ flow:'<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg>',
+ folder:'<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>'
+};
+const COURSES = [
+ {id:1, ic:'wallet', t:'Separar tus finanzas personales y las del negocio', d:'Ordena el dinero: cuentas separadas, sueldo del emprendedor, registros simples y una rutina semanal.', l:['Por qué mezclar el dinero es el error más común','Cómo asignarte un sueldo como emprendedor','Cuentas y registros básicos para tu negocio','Rutina financiera semanal de 30 minutos']},
+ {id:2, ic:'tag', t:'Precios y rentabilidad', d:'Entiende tus costos, calcula precios con método, define tu tarifa por hora y tu punto de equilibrio.', l:['Costos fijos y variables explicados con ejemplos','Cómo calcular el precio de un producto o servicio','Cuánto cobrar por hora como freelancer','Punto de equilibrio: cuánto necesitas vender']},
+ {id:3, ic:'flow', t:'Flujo de caja', d:'Distingue ganancia de dinero disponible, proyecta tus meses y construye una reserva.', l:['Ganancia no es lo mismo que dinero en caja','Cómo hacer un flujo de caja mensual','Cómo manejar meses de ingresos bajos','Fondo de reserva para tu negocio']},
+ {id:4, ic:'folder', t:'Orden administrativo y obligaciones', d:'Facturación, nociones tributarias generales, documentos y errores comunes al emprender.', l:['Conceptos básicos de facturación','Nociones generales sobre impuestos para emprendedores en Colombia','Cómo organizar comprobantes y documentos','Errores financieros comunes al emprender y cómo evitarlos']}
+];
+
+/* ===================== UTILIDADES ===================== */
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {
+  get(k, d){ try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} },
+  del(k){ try { localStorage.removeItem(k); } catch(e){} }
+};
+const money = new Intl.NumberFormat('es-CO', {style:'currency', currency:'COP', maximumFractionDigits:0});
+const money2 = new Intl.NumberFormat('es-CO', {style:'currency', currency:'COP', maximumFractionDigits:2});
+const fm = n => money.format(Math.round(n));
+const fm2 = n => money2.format(n);
+const pct = n => (Math.round(n * 10) / 10).toLocaleString('es-CO') + ' %';
+let prog = store.get('cf_prog', {done:{}, quiz:{}});
+if (!prog.done) prog.done = {}; if (!prog.quiz) prog.quiz = {};
+const saveProg = () => store.set('cf_prog', prog);
+const lid = (c, l) => c + '-' + l;
+function words(html){ return (html.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length; }
+function readTime(id){ const L = LESSONS[id]; return Math.max(3, Math.ceil(words(L.body + L.ex + L.pr) / 190)); }
+function courseOf(id){ return COURSES[parseInt(id, 10) - 1]; }
+function courseDone(c){ return c.l.filter((_, i) => prog.done[lid(c.id, i + 1)]).length; }
+function totalDone(){ return COURSES.reduce((s, c) => s + courseDone(c), 0); }
+const disclaimer = () => '<div class="notice" role="note"><strong>Aviso educativo.</strong> ' + esc(DISC) + '</div>';
+function bar(p, label){ return '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + Math.round(p) + '" aria-label="' + esc(label) + '"><i style="width:' + p + '%"></i></div>'; }
+
+/* ===================== PÁGINAS ===================== */
+function courseCard(c){
+  const n = courseDone(c), p = Math.round(n / 4 * 100);
+  const mins = c.l.reduce((s, _, i) => s + readTime(lid(c.id, i + 1)), 0);
+  const next = c.l.findIndex((_, i) => !prog.done[lid(c.id, i + 1)]);
+  const go = lid(c.id, next === -1 ? 1 : next + 1);
+  return '<article class="card course"><div class="ic">' + ICONS[c.ic] + '</div><h3>Curso ' + c.id + ': ' + esc(c.t) + '</h3>' +
+    '<div class="meta">4 lecciones · ~' + mins + ' min de lectura</div><p>' + esc(c.d) + '</p>' + bar(p, 'Progreso del curso ' + c.id) +
+    '<div class="pl">' + n + ' de 4 lecciones completadas (' + p + ' %)</div>' +
+    '<a class="btn" href="#leccion-' + go + '">' + (n === 0 ? 'Empezar curso' : n === 4 ? 'Repasar curso' : 'Continuar curso') + '</a></article>';
+}
+function pageInicio(){
+  return '<section class="hero"><div class="wrap"><span class="tag">Academia 100 % gratuita · Sin registro</span>' +
+  '<h1>Aprende a ordenar las finanzas de tu negocio, paso a paso</h1>' +
+  '<p class="lead">Una academia educativa creada por ' + esc(SITE.owner) + ' para emprendedores, freelancers y dueños de pequeños negocios. Lecciones cortas, herramientas y plantillas, sin pedirte datos personales.</p>' +
+  '<div class="btns"><a class="btn amb" href="#leccion-1-1">Empezar gratis</a><a class="btn out" href="#cursos">Ver cursos</a></div></div></section>' +
+  '<div class="wrap"><section class="blk"><h2>Cómo funciona</h2><div class="grid g3" style="margin-top:28px">' +
+  '<div class="card step"><span class="num">1</span><h3>Elige un curso</h3><p>Cuatro cursos temáticos: separar finanzas, precios, flujo de caja y orden administrativo.</p></div>' +
+  '<div class="card step"><span class="num">2</span><h3>Aprende con lecciones cortas</h3><p>Cada lección tiene objetivo, ejemplo práctico, tarea y un mini quiz que se corrige al instante.</p></div>' +
+  '<div class="card step"><span class="num">3</span><h3>Pon en práctica con herramientas</h3><p>Calculadoras y plantillas descargables para aplicar lo aprendido a tu negocio.</p></div></div></section>' +
+  '<section class="blk"><h2>Nuestros cursos</h2><div class="grid g4">' + COURSES.map(courseCard).join('') + '</div></section>' +
+  '<section class="blk"><h2>Lo que somos y lo que no somos</h2><div class="two">' +
+  '<div class="card"><h3>Lo que somos</h3><ul class="yes"><li>Una plataforma de contenido exclusivamente educativo.</li><li>Un recurso gratuito y sin registro.</li><li>Un espacio para aprender conceptos y practicar con ejemplos ilustrativos.</li><li>Un proyecto con datos de contacto visibles y transparentes.</li></ul></div>' +
+  '<div class="card"><h3>Lo que no somos</h3><ul class="no"><li>Una entidad financiera, contable o legal.</li><li>Un servicio de asesoría personalizada.</li><li>Un proveedor de préstamos, financiamiento, inversiones o criptomonedas.</li><li>Una promesa de resultados: aprender no garantiza ingresos.</li></ul></div></div></section>' +
+  disclaimer() + '</div>';
+}
+function pageCursos(){
+  return '<div class="wrap"><div class="pagehead"><h1>Cursos</h1><p>Cuatro cursos, 16 lecciones. Avanza a tu ritmo: tu progreso se guarda solo en tu navegador.</p></div>' +
+  COURSES.map(c => {
+    const n = courseDone(c), p = Math.round(n / 4 * 100);
+    return '<section class="card" style="margin-bottom:20px"><div style="display:flex;gap:14px;align-items:center"><div class="course"><div class="ic" style="margin:0">' + ICONS[c.ic] + '</div></div><div><h2 style="margin:0;font-size:1.3rem">Curso ' + c.id + ': ' + esc(c.t) + '</h2><p style="margin:.3em 0 0;color:var(--mut)">' + esc(c.d) + '</p></div></div>' +
+    '<div style="margin-top:14px">' + bar(p, 'Progreso del curso ' + c.id) + '<div class="pl">' + n + ' de 4 completadas</div></div><ol style="list-style:none;padding:0;margin:0">' +
+    c.l.map((t, i) => { const id = lid(c.id, i + 1); return '<li><a href="#leccion-' + id + '" style="display:flex;gap:10px;padding:.6em .4em;border-top:1px solid var(--bd);text-decoration:none"><span class="side"><span class="ck ' + (prog.done[id] ? 'on' : '') + '" style="position:static;display:inline-flex;width:24px;height:24px;border:2px solid var(--bd);border-radius:50%;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;' + (prog.done[id] ? 'background:var(--ok);border-color:var(--ok);color:#fff' : '') + '">' + (prog.done[id] ? '✓' : '') + '</span></span><span><strong>' + id.replace('-', '.') + '</strong> ' + esc(t) + ' <small style="color:var(--mut)">· ' + readTime(id) + ' min</small></span></a></li>'; }).join('') +
+    '</ol></section>';
+  }).join('') + disclaimer() + '</div>';
+}
+
+function pageLesson(c, l){
+  const id = lid(c, l), L = LESSONS[id], C = COURSES[c - 1];
+  const prev = l > 1 ? lid(c, l - 1) : (c > 1 ? lid(c - 1, 4) : null);
+  const next = l < 4 ? lid(c, l + 1) : (c < 4 ? lid(c + 1, 1) : null);
+  const done = !!prog.done[id];
+  const side = '<aside class="side" id="side" aria-label="Lecciones del curso"><h2>Curso ' + c + ': ' + esc(C.t) + '</h2>' + bar(courseDone(C) / 4 * 100, 'Progreso del curso') + '<div class="pl">' + courseDone(C) + ' de 4 completadas</div><ol>' +
+    C.l.map((t, i) => { const k = lid(c, i + 1); return '<li><a href="#leccion-' + k + '"' + (k === id ? ' aria-current="page"' : '') + '><span class="ck ' + (prog.done[k] ? 'on' : '') + '" aria-hidden="true">' + (prog.done[k] ? '✓' : '') + '</span><span>' + k.replace('-', '.') + ' ' + esc(t) + (prog.done[k] ? ' <span class="sr" style="position:absolute;left:-999px">(completada)</span>' : '') + '</span></a></li>'; }).join('') + '</ol></aside>';
+  const saved = prog.quiz[id];
+  const quiz = '<section class="quiz" id="quiz" aria-labelledby="qh"><h3 id="qh">Mini quiz</h3><p>Elige una opción en cada pregunta: se corrige al instante.</p>' +
+    L.q.map((q, qi) => '<div class="qq" data-q="' + qi + '"><div class="qt">' + (qi + 1) + '. ' + esc(q.q) + '</div>' +
+      q.o.map((o, oi) => '<button type="button" class="opt" data-l="' + id + '" data-q="' + qi + '" data-o="' + oi + '">' + esc(o) + '</button>').join('') + '<div class="fb-w" aria-live="polite"></div></div>').join('') +
+    '<div class="score" id="score" aria-live="polite">' + (saved ? 'Último resultado guardado: ' + saved.s + ' de ' + saved.t + '.' : '') + '</div></section>';
+  return '<div class="wrap"><div class="crumb"><a href="#cursos">Cursos</a> › Curso ' + c + ' › Lección ' + c + '.' + l + '</div>' +
+  '<div class="lgrid"><div><button type="button" class="btn out" id="sidetoggle" aria-expanded="false" aria-controls="side"><span>Lecciones del curso</span><span aria-hidden="true">▾</span></button>' + side + '</div>' +
+  '<article class="art" id="art"><div class="chips"><span class="chip">Curso ' + c + ': ' + esc(C.t) + '</span><span class="chip">Lección ' + c + '.' + l + ' de 4</span><span class="chip">⏱ ' + readTime(id) + ' min de lectura</span></div>' +
+  '<h1>' + id.replace('-', '.') + ' ' + esc(C.l[l - 1]) + '</h1>' +
+  '<div class="obj"><strong>Objetivo de la lección:</strong> ' + esc(L.obj) + '</div>' + L.body +
+  '<div class="ex"><h3>Ejemplo práctico</h3>' + L.ex + '</div>' +
+  '<div class="practice"><h3>✍ Ponlo en práctica</h3><p>' + esc(L.pr) + '</p></div>' + quiz +
+  '<div class="actions"><button type="button" class="btn ' + (done ? 'done' : 'amb') + '" id="markdone" aria-pressed="' + done + '">' + (done ? '✓ Lección completada (clic para desmarcar)' : 'Marcar como completada') + '</button></div>' +
+  '<div class="lnav">' + (prev ? '<a class="btn out" href="#leccion-' + prev + '">← Lección anterior</a>' : '<a class="btn out" href="#cursos">← Ver cursos</a>') +
+  (next ? '<a class="btn" href="#leccion-' + next + '">Siguiente lección →</a>' : '<a class="btn" href="#mi-progreso">Ver mi progreso →</a>') + '</div>' +
+  disclaimer() + '</article></div></div>';
+}
+
+/* ---------- Herramientas ---------- */
+function field(id, label, hint){ return '<label for="' + id + '">' + label + (hint ? ' <span class="hint">' + hint + '</span>' : '') + '</label><input type="number" id="' + id + '" min="0" step="any" inputmode="decimal">'; }
+function pageHerramientas(){
+  let cf = '';
+  for (let i = 0; i < 6; i++) cf += '<div class="cf"><b>Mes ' + (i + 1) + '</b><div><label class="sr" for="ci' + i + '" style="position:absolute;left:-999px">Ingresos mes ' + (i + 1) + '</label><input type="number" id="ci' + i + '" min="0" step="any" placeholder="Ingresos"></div><div><label for="ce' + i + '" style="position:absolute;left:-999px">Gastos mes ' + (i + 1) + '</label><input type="number" id="ce' + i + '" min="0" step="any" placeholder="Gastos"></div></div>';
+  return '<div class="wrap"><div class="pagehead"><h1>Herramientas</h1><p>Cuatro calculadoras para practicar. Todo se calcula en tu navegador; no enviamos ni guardamos tus datos. Los resultados son estimaciones educativas.</p></div>' +
+  '<div class="grid g2">' +
+  '<section class="card tool" id="t1"><h2 style="margin-top:0">1. Precio por hora (freelancer)</h2>' + field('h_ing', 'Ingreso mensual deseado (COP)') + field('h_gas', 'Gastos mensuales del negocio (COP)') + field('h_hor', 'Horas facturables al mes', '(no todas tus horas se cobran)') + field('h_res', 'Reserva para impuestos e imprevistos (%)', '(opcional, 0 a 90)') +
+  '<div class="actions"><button type="button" class="btn" id="h_go">Calcular</button><button type="button" class="btn out" id="h_clr">Limpiar</button></div><div id="h_out" aria-live="polite"></div></section>' +
+  '<section class="card tool" id="t2"><h2 style="margin-top:0">2. Punto de equilibrio</h2>' + field('p_fij', 'Costos fijos mensuales (COP)') + field('p_pre', 'Precio de venta por unidad (COP)') + field('p_var', 'Costo variable por unidad (COP)') +
+  '<div class="actions"><button type="button" class="btn" id="p_go">Calcular</button><button type="button" class="btn out" id="p_clr">Limpiar</button></div><div id="p_out" aria-live="polite"></div></section>' +
+  '<section class="card tool" id="t3"><h2 style="margin-top:0">3. Margen de ganancia</h2>' + field('m_cos', 'Costo por unidad (COP)') + field('m_pre', 'Precio de venta por unidad (COP)') +
+  '<div class="actions"><button type="button" class="btn" id="m_go">Calcular</button><button type="button" class="btn out" id="m_clr">Limpiar</button></div><div id="m_out" aria-live="polite"></div></section>' +
+  '<section class="card tool" id="t4"><h2 style="margin-top:0">4. Flujo de caja de 6 meses</h2>' + field('f_ini', 'Saldo inicial (COP)', '(opcional)') + '<p style="margin:12px 0 4px"><strong>Ingresos y gastos esperados por mes (COP)</strong></p>' + cf +
+  '<div class="actions"><button type="button" class="btn" id="f_go">Calcular</button><button type="button" class="btn out" id="f_ex">Cargar ejemplo</button><button type="button" class="btn out" id="f_clr">Limpiar</button></div><div id="f_out" aria-live="polite"></div></section>' +
+  '</div>' + disclaimer() + '</div>';
+}
+function numv(id){ const e = document.getElementById(id); const v = e.value.trim(); return v === '' ? NaN : Number(v); }
+function setOut(id, html){ document.getElementById(id).innerHTML = html; }
+const errBox = m => '<div class="err" role="alert">' + m + '</div>';
+const row = (a, b) => '<div class="row"><span>' + a + '</span><strong>' + b + '</strong></div>';
+function initTools(){
+  const note = '<p style="font-size:.88rem;color:var(--mut);margin:10px 0 0">Estimación con fines educativos. No es asesoría financiera ni tributaria.</p>';
+  $('#h_go').onclick = () => {
+    const ing = numv('h_ing'), gas = numv('h_gas'), hor = numv('h_hor'); let res = numv('h_res'); if (isNaN(res)) res = 0;
+    if ([ing, gas, hor].some(isNaN)) return setOut('h_out', errBox('Completa ingreso, gastos y horas facturables.'));
+    if (ing < 0 || gas < 0 || hor <= 0) return setOut('h_out', errBox('Los valores no pueden ser negativos y las horas deben ser mayores que cero.'));
+    if (res < 0 || res > 90) return setOut('h_out', errBox('La reserva debe estar entre 0 y 90 %.'));
+    const base = ing + gas, tot = base / (1 - res / 100), tar = tot / hor;
+    setOut('h_out', '<div class="res"><div>Tarifa mínima por hora</div><div class="big">' + fm(tar) + '</div>' + row('Ingreso + gastos', fm(base)) + row('Total a cubrir con reserva', fm(tot)) + row('Horas facturables', hor.toLocaleString('es-CO')) + note + '</div>');
+  };
+  $('#h_clr').onclick = () => { ['h_ing','h_gas','h_hor','h_res'].forEach(i => document.getElementById(i).value = ''); setOut('h_out', ''); };
+  $('#p_go').onclick = () => {
+    const f = numv('p_fij'), p = numv('p_pre'), v = numv('p_var');
+    if ([f, p, v].some(isNaN)) return setOut('p_out', errBox('Completa los tres campos.'));
+    if (f < 0 || p <= 0 || v < 0) return setOut('p_out', errBox('Revisa los valores: el precio debe ser mayor que cero y ninguno puede ser negativo.'));
+    if (p <= v) return setOut('p_out', errBox('El precio debe ser mayor que el costo variable; de lo contrario cada venta aumenta la pérdida.'));
+    const mc = p - v, u = Math.ceil(f / mc - 1e-9);
+    setOut('p_out', '<div class="res"><div>Unidades necesarias al mes</div><div class="big">' + u.toLocaleString('es-CO') + '</div>' + row('Ventas necesarias', fm(u * p)) + row('Margen de contribución por unidad', fm(mc)) + row('Margen de contribución (%)', pct(mc / p * 100)) + note + '</div>');
+  };
+  $('#p_clr').onclick = () => { ['p_fij','p_pre','p_var'].forEach(i => document.getElementById(i).value = ''); setOut('p_out', ''); };
+  $('#m_go').onclick = () => {
+    const c = numv('m_cos'), p = numv('m_pre');
+    if (isNaN(c) || isNaN(p)) return setOut('m_out', errBox('Completa costo y precio.'));
+    if (c < 0 || p <= 0) return setOut('m_out', errBox('El costo no puede ser negativo y el precio debe ser mayor que cero.'));
+    const g = p - c;
+    setOut('m_out', '<div class="res"><div>Margen sobre el precio</div><div class="big">' + pct(g / p * 100) + '</div>' + row('Ganancia por unidad', fm2(g)) + row('Recargo sobre el costo', c > 0 ? pct(g / c * 100) : 'No aplica') + (g < 0 ? '<div class="alert">El precio es menor que el costo: cada unidad vendida genera pérdida.</div>' : '') + note + '</div>');
+  };
+  $('#m_clr').onclick = () => { ['m_cos','m_pre'].forEach(i => document.getElementById(i).value = ''); setOut('m_out', ''); };
+  $('#f_ex').onclick = () => { const I = [4000000,3500000,3000000,3800000,4200000,3600000], E = [3600000,3800000,3400000,3500000,3700000,3900000]; document.getElementById('f_ini').value = 1200000; for (let i = 0; i < 6; i++){ document.getElementById('ci' + i).value = I[i]; document.getElementById('ce' + i).value = E[i]; } };
+  $('#f_clr').onclick = () => { document.getElementById('f_ini').value = ''; for (let i = 0; i < 6; i++){ document.getElementById('ci' + i).value = ''; document.getElementById('ce' + i).value = ''; } setOut('f_out', ''); };
+  $('#f_go').onclick = () => {
+    let ini = numv('f_ini'); if (isNaN(ini)) ini = 0;
+    const I = [], E = []; let any = false, bad = false;
+    for (let i = 0; i < 6; i++){ let a = numv('ci' + i), b = numv('ce' + i); if (isNaN(a)) a = 0; if (isNaN(b)) b = 0; if (a < 0 || b < 0) bad = true; if (a || b) any = true; I.push(a); E.push(b); }
+    if (bad) return setOut('f_out', errBox('Los ingresos y gastos no pueden ser negativos.'));
+    if (!any) return setOut('f_out', errBox('Ingresa al menos un valor de ingresos o gastos.'));
+    const S = []; let acc = ini; for (let i = 0; i < 6; i++){ acc += I[i] - E[i]; S.push(acc); }
+    const neg = S.map((v, i) => v < 0 ? i + 1 : 0).filter(Boolean), netneg = I.map((v, i) => v - E[i] < 0 ? i + 1 : 0).filter(Boolean);
+    const mx = Math.max(0, ...S), mn = Math.min(0, ...S), rg = (mx - mn) || 1, y = v => 30 + (mx - v) / rg * 190, y0 = y(0), bw = 56;
+    let svg = '<svg class="chart" viewBox="0 0 640 280" role="img" aria-label="Gráfico de barras del saldo acumulado por mes"><line x1="20" x2="620" y1="' + y0 + '" y2="' + y0 + '" stroke="currentColor" stroke-opacity=".5"/>';
+    S.forEach((v, i) => { const x = 40 + i * 100, yy = y(v), h = Math.max(2, Math.abs(yy - y0)), top = v >= 0 ? y0 - h : y0; svg += '<rect x="' + x + '" y="' + top + '" width="' + bw + '" height="' + h + '" rx="4" fill="' + (v < 0 ? '#b3261e' : '#F2A541') + '"' + (v < 0 ? ' stroke="#fff" stroke-dasharray="4 3"' : '') + '/><text x="' + (x + bw / 2) + '" y="' + (v >= 0 ? top - 6 : top + h + 14) + '" text-anchor="middle" font-size="12" font-weight="700">' + (v < 0 ? '−' : '') + Math.abs(Math.round(v / 1000)).toLocaleString('es-CO') + ' mil</text><text x="' + (x + bw / 2) + '" y="268" text-anchor="middle" font-size="13">Mes ' + (i + 1) + '</text>'; });
+    svg += '</svg>';
+    const tbl = '<div class="tw"><table><thead><tr><th>Mes</th><th>Ingresos</th><th>Gastos</th><th>Neto</th><th>Saldo acumulado</th></tr></thead><tbody>' + S.map((v, i) => '<tr><td>' + (i + 1) + '</td><td>' + fm(I[i]) + '</td><td>' + fm(E[i]) + '</td><td>' + fm(I[i] - E[i]) + '</td><td><strong>' + (v < 0 ? '⚠ ' : '') + fm(v) + '</strong></td></tr>').join('') + '</tbody></table></div>';
+    setOut('f_out', '<div class="res"><div>Saldo al final del mes 6</div><div class="big">' + fm(S[5]) + '</div></div>' + svg +
+      (neg.length ? '<div class="alert" role="alert"><strong>Alerta:</strong> el saldo acumulado queda en negativo en: mes ' + neg.join(', mes ') + '. Revisa ingresos, gastos o tu reserva.</div>' : '<div class="good">Ningún mes termina con saldo acumulado negativo.</div>') +
+      (netneg.length ? '<div class="alert">Meses con flujo neto negativo (gastas más de lo que entra): mes ' + netneg.join(', mes ') + '.</div>' : '') + tbl + note);
+  };
+}
+
+/* ---------- Plantillas CSV ---------- */
+const TEMPLATES = {
+ ingresos: {name:'registro-ingresos-gastos.csv', title:'Registro de ingresos y gastos', desc:'Libro de movimientos con fecha, concepto, categoría, tipo, valor y medio de pago.', rows:[['Fecha','Concepto','Categoría','Tipo (Ingreso/Gasto)','Valor (COP)','Medio de pago','Notas'],['2026-01-05','Ejemplo: venta de producto','Ventas','Ingreso','100000','Transferencia',''],['2026-01-06','Ejemplo: compra de insumos','Insumos','Gasto','40000','Efectivo',''],['','','','','','',''],['','','','','','',''],['','','','','','',''],['','','','','','',''],['','','','','','',''],['','','','','','',''],['','','','','','',''],['','','','','','','']]},
+ flujo: {name:'flujo-de-caja-mensual.csv', title:'Flujo de caja mensual', desc:'Proyección de 6 meses: saldo inicial, entradas, salidas, flujo neto y saldo final.', rows:[['Concepto','Mes 1','Mes 2','Mes 3','Mes 4','Mes 5','Mes 6'],['Saldo inicial','','','','','',''],['Entradas: ventas cobradas','','','','','',''],['Entradas: otros ingresos','','','','','',''],['Salidas: costos variables','','','','','',''],['Salidas: costos fijos','','','','','',''],['Salidas: obligaciones y documentos','','','','','',''],['Salidas: sueldo del emprendedor','','','','','',''],['Total entradas','','','','','',''],['Total salidas','','','','','',''],['Flujo neto (entradas - salidas)','','','','','',''],['Saldo final (saldo inicial + flujo neto)','','','','','',''],['Aporte a la reserva','','','','','','']]},
+ control: {name:'lista-control-financiero-semanal.csv', title:'Lista de control financiero semanal', desc:'Checklist de tu rutina de 30 minutos, con espacio para fecha y notas.', rows:[['Paso','Tarea','Hecho (Sí/No)','Fecha','Notas'],['1','Revisar saldo real de cuentas y caja','','',''],['2','Reunir comprobantes de la semana','','',''],['3','Registrar ventas, compras y pagos en el libro de movimientos','','',''],['4','Clasificar movimientos por categoría','','',''],['5','Revisar cuentas por cobrar y definir a quién contactar','','',''],['6','Revisar pagos próximos de los siguientes 15 días','','',''],['7','Comparar ingresos y gastos con la semana anterior','','',''],['8','Archivar documentos en su carpeta','','',''],['9','Apartar el porcentaje acordado para la reserva','','',''],['10','Definir una acción para la próxima semana','','','']]}
+};
+function pagePlantillas(){
+  return '<div class="wrap"><div class="pagehead"><h1>Plantillas descargables</h1><p>Archivos CSV que se abren en Excel o Google Sheets. Se generan en tu navegador: no enviamos nada a ningún servidor.</p></div><div class="grid g3">' +
+  Object.keys(TEMPLATES).map(k => '<article class="card"><h3>' + esc(TEMPLATES[k].title) + '</h3><p>' + esc(TEMPLATES[k].desc) + '</p><button type="button" class="btn" data-dl="' + k + '">⬇ Descargar (.csv)</button></article>').join('') + '</div>' +
+  '<div class="card" style="margin-top:20px"><h3>Cómo abrirlas</h3><p>Excel: doble clic en el archivo descargado. Google Sheets: Archivo → Importar → Subir. Si ves todo en una sola columna, usa “Datos → Texto en columnas” y elige punto y coma como separador.</p></div>' + disclaimer() + '</div>';
+}
+function downloadCSV(k){
+  const T = TEMPLATES[k]; const csv = '﻿' + T.rows.map(r => r.map(c => '"' + String(c).replace(/"/g, '""') + '"').join(';')).join('\r\n');
+  const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
+  if (navigator.msSaveBlob) { navigator.msSaveBlob(blob, T.name); return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = T.name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+
+/* ---------- Mi progreso ---------- */
+function pageProgreso(){
+  const t = totalDone(), p = Math.round(t / 16 * 100);
+  return '<div class="wrap"><div class="pagehead"><h1>Mi progreso</h1><p>Tu avance se guarda únicamente en este navegador (localStorage). No se envía a ningún servidor.</p></div>' +
+  '<div class="card"><h2 style="margin-top:0">Progreso total: ' + p + ' %</h2>' + bar(p, 'Progreso total') + '<div class="pl">' + t + ' de 16 lecciones completadas</div></div>' +
+  '<div class="grid g2" style="margin-top:18px">' + COURSES.map(c => { const n = courseDone(c);
+    return '<section class="card"><h3>Curso ' + c.id + ': ' + esc(c.t) + '</h3>' + bar(n / 4 * 100, 'Progreso curso ' + c.id) + '<div class="pl">' + n + ' de 4 (' + (n * 25) + ' %)</div><ul style="list-style:none;padding:0;margin:0">' +
+      c.l.map((tt, i) => { const id = lid(c.id, i + 1), q = prog.quiz[id]; return '<li style="padding:.4em 0;border-top:1px solid var(--bd)"><a href="#leccion-' + id + '">' + (prog.done[id] ? '✓ ' : '○ ') + id.replace('-', '.') + ' ' + esc(tt) + '</a><br><small style="color:var(--mut)">' + (prog.done[id] ? 'Completada' : 'Pendiente') + ' · Quiz: ' + (q ? q.s + ' de ' + q.t : 'sin resolver') + '</small></li>'; }).join('') + '</ul></section>'; }).join('') + '</div>' +
+  '<div class="actions"><button type="button" class="btn out" id="resetProg">Reiniciar progreso</button></div>' + disclaimer() + '</div>';
+}
+
+/* ---------- Glosario ---------- */
+const GLOS = [
+['Activo','Bien o derecho que tiene valor para el negocio, como dinero, equipos, inventario o cuentas por cobrar.'],
+['Anticipo','Pago parcial que el cliente entrega antes de recibir el producto o servicio.'],
+['Capital de trabajo','Dinero disponible para operar el día a día: pagar proveedores, servicios y obligaciones de corto plazo.'],
+['Cartera','Conjunto de valores que los clientes le deben al negocio por ventas a crédito.'],
+['Categoría de gasto','Grupo en el que se clasifican los movimientos (por ejemplo, arriendo, transporte o publicidad).'],
+['Costo','Dinero que se gasta para producir, vender o entregar un producto o servicio.'],
+['Costo fijo','Costo que se paga más o menos igual cada periodo, sin importar el nivel de ventas.'],
+['Costo variable','Costo que cambia en proporción a lo que se vende o produce.'],
+['Cotización','Propuesta de precio y condiciones antes de concretar una venta.'],
+['Cuentas por cobrar','Valores que los clientes aún no han pagado.'],
+['Cuentas por pagar','Valores que el negocio debe a proveedores u otros terceros.'],
+['Deducción','Valor que, según la norma, puede restarse de una base para efectos tributarios. Consulta a un contador.'],
+['Depreciación','Distribución del costo de un equipo a lo largo de su vida útil.'],
+['Egreso','Salida de dinero del negocio.'],
+['Estacionalidad','Variaciones de ventas que se repiten en ciertas épocas del año.'],
+['Factura','Documento que deja constancia de una venta de bienes o servicios.'],
+['Flujo de caja','Registro del dinero que entra y sale en fechas reales, con el saldo resultante.'],
+['Fondo de reserva','Dinero apartado para cubrir imprevistos o meses de bajos ingresos.'],
+['Ganancia','Resultado positivo de ingresos menos costos y gastos en un periodo.'],
+['Horas facturables','Horas de trabajo que realmente se cobran a clientes.'],
+['Ingreso','Dinero que recibe el negocio por sus ventas o servicios.'],
+['Inventario','Mercancía o materiales disponibles para vender o usar en la producción.'],
+['Liquidez','Facilidad para disponer de dinero en el corto plazo y pagar obligaciones.'],
+['Margen de contribución','Precio de venta menos costo variable por unidad.'],
+['Margen de ganancia','Porcentaje de ganancia sobre el precio de venta.'],
+['Pasivo','Obligación o deuda que el negocio debe pagar.'],
+['Punto de equilibrio','Nivel de ventas en el que los ingresos igualan los costos totales.'],
+['Recargo (markup)','Porcentaje que se suma al costo para obtener el precio de venta.'],
+['Rentabilidad','Relación entre la ganancia obtenida y los recursos utilizados.'],
+['Retención en la fuente','Mecanismo de recaudo anticipado de impuestos en ciertos pagos, según la norma. Consulta a un contador.']
+];
+function pageGlosario(){
+  return '<div class="wrap narrow"><div class="pagehead"><h1>Glosario financiero</h1><p>30 términos básicos de finanzas para negocios, con definiciones sencillas.</p></div>' +
+  '<label for="gq" style="font-weight:700">Buscar un término</label><input type="search" id="gq" placeholder="Escribe una palabra..." autocomplete="off"><p id="gcount" aria-live="polite" class="pl"></p><dl id="glist"></dl>' + disclaimer() + '</div>';
+}
+function initGlosario(){
+  const render = () => {
+    const q = $('#gq').value.trim().toLowerCase();
+    const r = GLOS.filter(g => !q || g[0].toLowerCase().includes(q) || g[1].toLowerCase().includes(q));
+    $('#glist').innerHTML = r.length ? r.map(g => '<div class="term"><dt>' + esc(g[0]) + '</dt><dd>' + esc(g[1]) + '</dd></div>').join('') : '<p>No encontramos términos con “' + esc(q) + '”.</p>';
+    $('#gcount').textContent = r.length + ' de ' + GLOS.length + ' términos';
+  };
+  $('#gq').oninput = render; render();
+}
+
+/* ---------- Nosotros / Contacto ---------- */
+function pageNosotros(){
+  return '<div class="wrap narrow"><div class="pagehead"><h1>Nosotros</h1></div>' +
+  '<div class="card"><h2 style="margin-top:0">Misión</h2><p>Ofrecer educación financiera práctica, gratuita y comprensible para emprendedores, freelancers y dueños de pequeños negocios que quieren ordenar su dinero y decidir con información.</p>' +
+  '<h2>Metodología de enseñanza</h2><ul><li><strong>Lecciones cortas:</strong> un tema por lección, con objetivo claro.</li><li><strong>Ejemplos ilustrativos:</strong> negocios ficticios con cifras inventadas, siempre aclarado.</li><li><strong>Práctica inmediata:</strong> cada lección propone una tarea concreta.</li><li><strong>Autoevaluación:</strong> mini quiz con corrección y explicación al instante.</li><li><strong>Herramientas y plantillas</strong> para aplicar lo aprendido.</li></ul>' +
+  '<h2>Compromiso editorial</h2><p>Escribimos con lenguaje claro, evitamos promesas de resultados y señalamos los límites de cada contenido. Puedes leer más en nuestra <a href="#politica-editorial">política editorial</a>.</p>' +
+  '<h2>Lo que NO hacemos</h2><ul class="no"><li>No damos asesoría financiera, contable, tributaria ni legal.</li><li>No ofrecemos préstamos, financiamiento, inversiones, criptomonedas ni servicios contables.</li><li>No pedimos datos bancarios, tarjetas, contraseñas ni documentos.</li><li>No publicamos testimonios, certificados ni cifras de alumnos.</li></ul>' +
+  '<h2>Datos del titular</h2><p><strong>Titular:</strong> ' + esc(SITE.owner) + '<br><strong>Dirección:</strong> ' + esc(SITE.addr) + '<br><strong>Correo:</strong> <a href="mailto:' + SITE.email + '">' + SITE.email + '</a><br><strong>Sitio:</strong> ' + SITE.domain + '</p></div>' + disclaimer() + '</div>';
+}
+function pageContacto(){
+  return '<div class="wrap narrow"><div class="pagehead"><h1>Contacto</h1><p>Escríbenos con preguntas o sugerencias sobre el contenido educativo.</p></div>' +
+  '<div class="card"><p><strong>Correo:</strong> <a href="mailto:' + SITE.email + '">' + SITE.email + '</a><br><strong>Dirección:</strong> ' + esc(SITE.addr) + '<br><strong>Titular:</strong> ' + esc(SITE.owner) + '</p></div>' +
+  /* ============================================================
+     CÓMO CONECTAR ESTE FORMULARIO A FORMSPREE (opcional):
+     1) Crea una cuenta en formspree.io y un formulario nuevo; te darán una URL como https://formspree.io/f/xxxxxxxx
+     2) En la función initContacto(), reemplaza la línea que abre mailto: por un fetch POST a esa URL con los campos del formulario
+        (fetch(URL,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)})).
+     3) Actualiza la política de privacidad indicando que Formspree procesa los mensajes.
+     Por defecto, este formulario abre tu programa de correo con mailto: y no envía datos a ningún servidor.
+     ============================================================ */
+  '<form class="card" id="cform" novalidate style="margin-top:18px"><h2 style="margin-top:0">Formulario de contacto</h2>' +
+  '<label for="cn" style="font-weight:700">Nombre</label><input id="cn" autocomplete="name"><div class="err" id="cn_e"></div>' +
+  '<label for="cm" style="font-weight:700;display:block;margin-top:12px">Correo electrónico</label><input id="cm" type="email" autocomplete="email"><div class="err" id="cm_e"></div>' +
+  '<label for="cs" style="font-weight:700;display:block;margin-top:12px">Asunto</label><select id="cs"><option>Pregunta sobre un curso</option><option>Sugerencia de contenido</option><option>Corrección o error</option><option>Otro</option></select>' +
+  '<label for="cx" style="font-weight:700;display:block;margin-top:12px">Mensaje</label><textarea id="cx"></textarea><div class="err" id="cx_e"></div>' +
+  '<div style="display:flex;gap:10px;align-items:flex-start;margin-top:12px"><input type="checkbox" id="cp" style="width:22px;height:22px;min-height:0;margin-top:4px;flex:none"><label for="cp" style="font-weight:400;margin:0">He leído y acepto la <a href="#privacidad">política de privacidad</a>. Entiendo que al enviar se abrirá mi programa de correo.</label></div><div class="err" id="cp_e"></div>' +
+  '<p style="font-size:.9rem;color:var(--mut)">No incluyas datos bancarios, contraseñas ni documentos de identidad.</p><div class="actions"><button type="submit" class="btn">Enviar por correo</button></div></form>' + disclaimer() + '</div>';
+}
+function initContacto(){
+  $('#cform').addEventListener('submit', e => {
+    e.preventDefault();
+    const n = $('#cn').value.trim(), m = $('#cm').value.trim(), x = $('#cx').value.trim(), ok = $('#cp').checked; let bad = false;
+    const set = (id, msg) => { $('#' + id + '_e').textContent = msg; if (msg) bad = true; };
+    set('cn', n.length < 2 ? 'Escribe tu nombre.' : '');
+    set('cm', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m) ? '' : 'Escribe un correo válido.');
+    set('cx', x.length < 10 ? 'El mensaje debe tener al menos 10 caracteres.' : '');
+    set('cp', ok ? '' : 'Debes aceptar la política de privacidad.');
+    if (bad) return;
+    const body = 'Nombre: ' + n + '\nCorreo: ' + m + '\n\n' + x;
+    location.href = 'mailto:' + SITE.email + '?subject=' + encodeURIComponent($('#cs').value + ' — colfrings') + '&body=' + encodeURIComponent(body);
+  });
+}
+
+/* ---------- Legales ---------- */
+const UPD = '<p class="upd">Última actualización: 3 de diciembre de 2026.</p>';
+const LEGAL = {
+privacidad: ['Política de privacidad', `
+<p>Esta política explica cómo ${SITE.name} (${SITE.domain}) trata la información de las personas que visitan el sitio. Aplica en el marco de la normativa colombiana de protección de datos personales (Ley 1581 de 2012 y sus normas reglamentarias).</p>
+<h2>1. Responsable</h2><p><strong>Titular:</strong> ${SITE.owner}<br><strong>Dirección:</strong> ${SITE.addr}<br><strong>Correo:</strong> ${SITE.email}</p>
+<h2>2. Qué datos tratamos</h2>
+<ul><li><strong>No exigimos registro</strong> ni solicitamos datos bancarios, tarjetas, contraseñas ni documentos.</li>
+<li><strong>Progreso y preferencias:</strong> tus lecciones completadas, resultados de quizzes, tema visual y elección de cookies se guardan <strong>solo en el almacenamiento local de tu navegador</strong> (localStorage). No se envían a nuestros servidores y puedes borrarlos con el botón “Reiniciar progreso” o limpiando los datos del sitio.</li>
+<li><strong>Herramientas y plantillas:</strong> los cálculos se realizan en tu navegador; no recibimos los valores que escribes.</li>
+<li><strong>Formulario de contacto:</strong> al enviarlo se abre tu programa de correo con los datos que tú rellenaste (nombre, correo y mensaje). Esos datos llegan a ${SITE.email} únicamente si tú envías el correo.</li></ul>
+<h2>3. Google Analytics y Google Ads</h2>
+<p>El sitio puede usar Google Analytics y Google Ads para medir el uso del sitio y la eficacia de campañas. Estas etiquetas solo se activan si das tu consentimiento en el banner de cookies (Consent Mode v2: por defecto todo está en “denegado”). Google puede recopilar identificadores en línea, datos de navegación y de dispositivo, y procesarlos en otros países. Puedes cambiar tu elección en cualquier momento desde “Configurar cookies” en el pie de página, y consultar cómo Google trata los datos en su política de privacidad.</p>
+<h2>4. Finalidades y base</h2><p>Atender consultas que nos envíes, mejorar el contenido educativo y, con tu consentimiento, medir el uso del sitio y campañas publicitarias.</p>
+<h2>5. Tus derechos</h2><p>Como titular puedes conocer, actualizar y rectificar tus datos, solicitar prueba de la autorización, ser informado del uso, revocar la autorización y solicitar la supresión cuando proceda, y presentar quejas ante la Superintendencia de Industria y Comercio (SIC). Para ejercerlos escribe a ${SITE.email}.</p>
+<h2>6. Conservación y seguridad</h2><p>Conservamos los correos que recibes de nosotros solo el tiempo necesario para atender tu consulta. Aplicamos medidas razonables para proteger la información, aunque ninguna transmisión por internet es completamente segura.</p>
+<h2>7. Menores de edad</h2><p>El sitio no está dirigido a menores de 14 años y no recopilamos intencionalmente sus datos.</p>
+<h2>8. Cambios</h2><p>Podemos actualizar esta política; publicaremos la nueva versión en esta página con su fecha.</p>`],
+terminos: ['Términos y condiciones', `
+<h2>1. Aceptación</h2><p>Al usar ${SITE.domain} aceptas estos términos. Si no estás de acuerdo, no uses el sitio.</p>
+<h2>2. Naturaleza del servicio</h2><p>${SITE.name} es una plataforma de contenido <strong>exclusivamente educativo y gratuito</strong>. No es una entidad financiera, contable, tributaria ni legal; no ofrece préstamos, financiamiento, inversiones, criptomonedas ni servicios contables.</p>
+<h2>3. Sin asesoría</h2><p>El contenido, las calculadoras y las plantillas son informativos y de carácter general. No constituyen asesoría personalizada ni garantizan resultados. Los ejemplos usan negocios y cifras ficticios. Antes de tomar decisiones consulta con un profesional certificado.</p>
+<h2>4. Uso permitido</h2><p>Puedes usar el sitio para fines personales y educativos. No está permitido copiar masivamente el contenido, presentarlo como propio, intentar vulnerar el sitio ni usarlo de forma ilícita.</p>
+<h2>5. Propiedad intelectual</h2><p>Los textos, el diseño y el código del sitio pertenecen a su titular, salvo indicación distinta. Puedes citar fragmentos breves indicando la fuente y el enlace.</p>
+<h2>6. Herramientas y plantillas</h2><p>Los resultados de las herramientas son estimaciones que dependen de los datos que ingreses. Las plantillas se ofrecen “tal cual”; eres responsable de verificarlas y adaptarlas a tu caso.</p>
+<h2>7. Limitación de responsabilidad</h2><p>En la medida permitida por la ley, el titular no responde por decisiones tomadas con base en el contenido ni por interrupciones o errores del sitio. Esto no limita derechos que la ley reconozca a los consumidores.</p>
+<h2>8. Enlaces de terceros</h2><p>Podemos enlazar a sitios oficiales o de terceros; no controlamos su contenido.</p>
+<h2>9. Ley aplicable</h2><p>Estos términos se rigen por las leyes de la República de Colombia. Las controversias se someterán a las autoridades competentes en Bogotá D. C.</p>
+<h2>10. Contacto</h2><p>${SITE.email} · ${SITE.addr}</p>`],
+cookies: ['Política de cookies', `
+<p>Esta política explica qué tecnologías de almacenamiento usa ${SITE.domain} y cómo puedes controlarlas.</p>
+<h2>¿Qué son?</h2><p>Son pequeños archivos o datos que un sitio guarda en tu navegador para recordar información o medir el uso.</p>
+<h2>Tipos que usamos</h2>
+<div class="tw"><table><thead><tr><th>Tipo</th><th>Para qué</th><th>Cuándo</th></tr></thead><tbody>
+<tr><td><strong>Necesarias</strong> (localStorage: cf_consent, cf_theme, cf_prog)</td><td>Guardar tu elección de cookies, tu tema claro/oscuro y tu progreso en la academia. Permanecen solo en tu dispositivo.</td><td>Siempre activas</td></tr>
+<tr><td><strong>Analíticas</strong> (Google Analytics)</td><td>Medir de forma agregada cómo se usa el sitio para mejorarlo.</td><td>Solo si las aceptas</td></tr>
+<tr><td><strong>Publicidad</strong> (Google Ads)</td><td>Medir campañas y la eficacia de los anuncios.</td><td>Solo si las aceptas</td></tr></tbody></table></div>
+<h2>Consent Mode v2</h2><p>Usamos Google Consent Mode v2: hasta que aceptes, el almacenamiento de analítica y publicidad permanece <strong>denegado</strong>. Si rechazas, no se activan.</p>
+<h2>Cómo cambiar tu elección</h2><p>Usa el botón “Configurar cookies” del pie de página para aceptar, rechazar o ajustar. También puedes borrar los datos del sitio desde tu navegador. Google ofrece herramientas adicionales para gestionar sus cookies y anuncios.</p>
+<h2>Terceros</h2><p>Google LLC puede tratar datos según su propia política de privacidad. ${SITE.name} no vende datos personales.</p>`],
+'aviso-legal': ['Aviso legal', `
+<h2>Identificación del titular</h2><p><strong>Titular:</strong> ${SITE.owner}<br><strong>Dirección:</strong> ${SITE.addr}<br><strong>Correo:</strong> ${SITE.email}<br><strong>Sitio web:</strong> https://${SITE.domain}/</p>
+<h2>Objeto</h2><p>${SITE.domain} es un sitio web educativo y gratuito sobre educación financiera para emprendedores, freelancers y pequeños negocios.</p>
+<h2>Carácter educativo</h2><p>${DISC}</p>
+<h2>Servicios que no se prestan</h2><p>Este sitio no es una entidad financiera, contable ni legal, y no ofrece préstamos, financiamiento, inversiones, criptomonedas ni servicios contables. El contenido sobre impuestos es informativo y general: consulta a un contador y a la autoridad tributaria oficial de Colombia (DIAN).</p>
+<h2>Propiedad intelectual</h2><p>Los contenidos del sitio están protegidos por la normativa de derechos de autor. Se prohíbe su reproducción sin autorización, salvo citas breves con la fuente.</p>
+<h2>Responsabilidad</h2><p>Hacemos esfuerzos razonables por mantener el contenido correcto y actualizado, pero no garantizamos que esté libre de errores ni que sea aplicable a cada caso particular.</p>
+<h2>Ley aplicable</h2><p>Se aplica la legislación colombiana.</p>`],
+'politica-editorial': ['Política editorial', `
+<h2>Propósito</h2><p>Publicar contenido educativo claro, útil y honesto sobre finanzas para pequeños negocios.</p>
+<h2>Principios</h2><ul><li><strong>Claridad:</strong> lenguaje sencillo y ejemplos concretos.</li><li><strong>Honestidad:</strong> no prometemos ingresos, resultados ni “fórmulas rápidas”.</li><li><strong>Transparencia:</strong> los ejemplos usan negocios y cifras ficticios, y se indica como tal.</li><li><strong>Independencia:</strong> no publicamos contenido patrocinado ni recomendamos productos o entidades financieras específicas.</li><li><strong>Responsabilidad:</strong> en temas tributarios o legales damos solo conceptos generales y remitimos a profesionales y a fuentes oficiales.</li></ul>
+<h2>Proceso</h2><p>Cada lección se redacta con objetivo definido, se revisa por consistencia y claridad, y se actualiza cuando detectamos cambios relevantes o errores.</p>
+<h2>Correcciones</h2><p>Si encuentras un error, escríbenos a ${SITE.email}. Corregiremos lo que proceda y ajustaremos la fecha de actualización.</p>
+<h2>Lo que no publicamos</h2><p>Testimonios inventados, cifras de alumnos, certificados, urgencia falsa ni promesas de resultados.</p>
+<h2>Aviso</h2><p>${DISC}</p>`]
+};
+function pageLegal(k){ return '<div class="wrap narrow"><div class="legal"><h1>' + LEGAL[k][0] + '</h1>' + UPD + LEGAL[k][1] + '</div></div>'; }
+function page404(){ return '<div class="wrap narrow" style="text-align:center;padding:60px 0"><h1>404 — Página no encontrada</h1><p>La sección que buscas no existe o fue movida.</p><div class="actions" style="justify-content:center"><a class="btn" href="#inicio">Ir al inicio</a><a class="btn out" href="#cursos">Ver cursos</a></div></div>'; }
+
+/* ===================== ROUTER ===================== */
+const TITLES = {inicio:'Academia gratuita de educación financiera', cursos:'Cursos', herramientas:'Herramientas', plantillas:'Plantillas', 'mi-progreso':'Mi progreso', glosario:'Glosario', nosotros:'Nosotros', contacto:'Contacto'};
+function route(){
+  const h = decodeURIComponent((location.hash || '#inicio').slice(1)) || 'inicio';
+  let html, title, active = h, init = null;
+  const m = h.match(/^leccion-(\d)-(\d)$/);
+  if (m && LESSONS[m[1] + '-' + m[2]]) { html = pageLesson(+m[1], +m[2]); title = m[1] + '.' + m[2] + ' ' + COURSES[m[1] - 1].l[m[2] - 1]; active = 'cursos'; init = initLesson; }
+  else if (h === 'inicio') html = pageInicio();
+  else if (h === 'cursos') html = pageCursos();
+  else if (h === 'herramientas') { html = pageHerramientas(); init = initTools; }
+  else if (h === 'plantillas') html = pagePlantillas();
+  else if (h === 'mi-progreso') html = pageProgreso();
+  else if (h === 'glosario') { html = pageGlosario(); init = initGlosario; }
+  else if (h === 'nosotros') html = pageNosotros();
+  else if (h === 'contacto') { html = pageContacto(); init = initContacto; }
+  else if (LEGAL[h]) { html = pageLegal(h); title = LEGAL[h][0]; active = ''; }
+  else { html = page404(); title = 'Página no encontrada (404)'; active = ''; }
+  document.getElementById('app').innerHTML = html;
+  document.title = (title || TITLES[h] || 'Academia') + ' — colfrings';
+  $$('#nav a').forEach(a => a.getAttribute('data-r') === active ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  closeMenu(); window.scrollTo(0, 0); $('#rbar').style.width = '0';
+  if (init) init();
+  $('#contenido').focus({preventScroll:true});
+}
+function closeMenu(){ $('#nav').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false'); }
+
+/* ---------- Lección: quiz, completar, sidebar ---------- */
+let QS = {};
+function initLesson(){
+  QS = {};
+  const m = location.hash.match(/leccion-(\d)-(\d)/), id = m[1] + '-' + m[2];
+  $('#sidetoggle').onclick = function(){ const s = $('#side'); const o = s.classList.toggle('open'); this.setAttribute('aria-expanded', o); };
+  $('#markdone').onclick = () => {
+    if (prog.done[id]) delete prog.done[id]; else prog.done[id] = true;
+    saveProg(); const y = window.scrollY; route(); window.scrollTo(0, y);
+    const C = COURSES[+m[1] - 1];
+    if (prog.done[id] && courseDone(C) === 4) showCongrats(C);
+  };
+}
+function showCongrats(C){
+  const r = $('#modalRoot');
+  r.innerHTML = '<div class="ov"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="trophy"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div><h2 id="mt">¡Felicitaciones!</h2><p>Completaste el curso <strong>' + esc(C.t) + '</strong>. Seguir practicando cada semana es lo que consolida el aprendizaje.</p><div class="actions" style="justify-content:center"><a class="btn amb" href="#mi-progreso" id="mgo">Ver mi progreso</a><button type="button" class="btn out" id="mclose">Cerrar</button></div></div></div>';
+  const close = () => { r.innerHTML = ''; };
+  $('#mclose').onclick = close; $('#mgo').addEventListener('click', close); $('#mclose').focus();
+  r.onkeydown = e => { if (e.key === 'Escape') close(); };
+}
+
+/* ===================== EVENTOS GLOBALES ===================== */
+document.addEventListener('click', e => {
+  const o = e.target.closest('.opt');
+  if (o && !o.disabled) {
+    const id = o.dataset.l, qi = +o.dataset.q, oi = +o.dataset.o, Q = LESSONS[id].q[qi];
+    const wrap = o.closest('.qq'); if (wrap.dataset.done) return; wrap.dataset.done = '1';
+    $$('.opt', wrap).forEach((b, i) => { b.disabled = true; if (i === Q.a) b.classList.add('right'); });
+    const ok = oi === Q.a; if (!ok) o.classList.add('wrong');
+    $('.fb-w', wrap).innerHTML = '<div class="fb ' + (ok ? 'ok' : 'ko') + '"><strong>' + (ok ? '✓ ¡Correcto!' : '✕ Incorrecto.') + '</strong> ' + esc(Q.e) + '</div>';
+    QS[qi] = ok;
+    if (Object.keys(QS).length === LESSONS[id].q.length) {
+      const s = Object.values(QS).filter(Boolean).length, t = LESSONS[id].q.length;
+      prog.quiz[id] = {s, t}; saveProg();
+      $('#score').innerHTML = 'Resultado: ' + s + ' de ' + t + '. <button type="button" class="btn out sm" id="retry">Repetir quiz</button>';
+    }
+    return;
+  }
+  if (e.target.id === 'retry') { const y = window.scrollY; route(); window.scrollTo(0, y); return; }
+  const dl = e.target.closest('[data-dl]'); if (dl) { downloadCSV(dl.dataset.dl); return; }
+  if (e.target.id === 'resetProg') {
+    if (confirm('¿Seguro que quieres reiniciar todo tu progreso y resultados de quizzes? Esta acción no se puede deshacer.')) { prog = {done:{}, quiz:{}}; saveProg(); route(); }
+    return;
+  }
+  const a = e.target.closest('a[href^="#"]');
+  if (a && a.getAttribute('href') === (location.hash || '#inicio') && a.getAttribute('href').length > 1) { route(); }
+});
+window.addEventListener('hashchange', route);
+$('#burger').onclick = function(){ const o = $('#nav').classList.toggle('open'); this.setAttribute('aria-expanded', o); this.setAttribute('aria-label', o ? 'Cerrar menú' : 'Abrir menú'); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+/* Tema */
+const SUN = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+const MOON = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+function paintTheme(){ const d = document.documentElement.getAttribute('data-theme') === 'dark'; $('#theme').innerHTML = d ? SUN : MOON; $('#theme').setAttribute('aria-pressed', d); }
+$('#theme').onclick = () => { const d = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'; document.documentElement.setAttribute('data-theme', d); store.set('cf_theme', d); try { localStorage.setItem('cf_theme', d); } catch(e){} paintTheme(); };
+paintTheme();
+
+/* Barra de lectura y volver arriba */
+window.addEventListener('scroll', () => {
+  const art = $('#art'), b = $('#rbar');
+  if (art) { const r = art.getBoundingClientRect(), tot = r.height - window.innerHeight; b.style.width = Math.max(0, Math.min(100, tot > 0 ? (-r.top / tot) * 100 : 100)) + '%'; } else b.style.width = '0';
+  $('#top').classList.toggle('show', window.scrollY > 500);
+}, {passive:true});
+$('#top').onclick = () => window.scrollTo({top:0, behavior:'smooth'});
+
+/* Cookies / Consent Mode v2 */
+function applyConsent(c){
+  gtag('consent', 'update', {analytics_storage: c.analytics ? 'granted' : 'denied', ad_storage: c.ads ? 'granted' : 'denied', ad_user_data: c.ads ? 'granted' : 'denied', ad_personalization: c.ads ? 'granted' : 'denied'});
+}
+function setConsent(c){ c.ts = new Date().toISOString(); store.set('cf_consent', c); try { localStorage.setItem('cf_consent', JSON.stringify(c)); } catch(e){} applyConsent(c); hideBanner(); }
+function showBanner(cfg){
+  const c = store.get('cf_consent', null);
+  $('#ckA').checked = !!(c && c.analytics); $('#ckP').checked = !!(c && c.ads);
+  $('#cb').classList.add('show'); document.body.classList.add('cbopen');
+  setCfg(!!cfg); $('#cbAcc').focus();
+}
+function hideBanner(){ $('#cb').classList.remove('show'); document.body.classList.remove('cbopen'); }
+function setCfg(on){ $('#cbcfg').classList.toggle('show', on); $('#cbSave').style.display = on ? '' : 'none'; $('#cbCfg').setAttribute('aria-expanded', on); }
+$('#cbAcc').onclick = () => setConsent({analytics:true, ads:true});
+$('#cbRej').onclick = () => setConsent({analytics:false, ads:false});
+$('#cbCfg').onclick = () => setCfg(!$('#cbcfg').classList.contains('show'));
+$('#cbSave').onclick = () => setConsent({analytics:$('#ckA').checked, ads:$('#ckP').checked});
+$('#cookieReopen').onclick = () => showBanner(true);
+
+/* Inicio */
+$('#year').textContent = new Date().getFullYear();
+$('#footDisc').textContent = DISC;
+if (!store.get('cf_consent', null)) showBanner(false);
+route();
+</script>
+</body>
+</html>
